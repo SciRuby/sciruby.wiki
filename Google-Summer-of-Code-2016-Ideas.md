@@ -6,7 +6,9 @@ IMPORTANT NOTICE: SciRuby encourages *diversity*. Scientific progress in general
 
 # Instructions for students
 
-See also: [GSoC Student Application](https://github.com/SciRuby/sciruby/wiki/GSoC-2016-Student-Application)
+See also: 
+* [GSoC Student Application](https://github.com/SciRuby/sciruby/wiki/GSoC-2016-Student-Application)
+* [Previously Successful GSOC Proposals](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2016-Application#past-student-proposals)
 
 We strongly recommend that you pick one of the ideas listed below. We value contributions in advance of GSoC, even if they're just little ones. Go pick out something in one of our trackers and work on it, talk to folks on the listserv, and get an idea for what features are needed.
 
