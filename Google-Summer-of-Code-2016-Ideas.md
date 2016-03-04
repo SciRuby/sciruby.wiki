@@ -49,6 +49,7 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
   - Conceptualizing and writing an automated test suite for the [NMatrix C API](https://github.com/SciRuby/nmatrix/blob/master/ext/nmatrix/nmatrix.h).
   - Creating infrastructure for making it easier to debug C extensions for NMatrix and plugins. Ideally we should be able to get at least a stack trace of C functions with a few commands.
   - Making infrastructure for checking possible memory leaks.
+* Additionally, potential applicants are encouraged at exploring the possibility of creating _generic_ infrastructure for testing and debugging C code of Ruby extensions in ANY gem.
 * Recommended skills - Knowledge of debugging and profiling tools for C/C++, task automation in Ruby, knowledge of C/C++ and Ruby (rspec) testing frameworks.
 
 ### Port NMatrix to JRuby
