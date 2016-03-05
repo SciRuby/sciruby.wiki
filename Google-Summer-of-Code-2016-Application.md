@@ -122,3 +122,4 @@ We believe in creating an environment which is welcoming for underrepresented gr
 Potential students who want to apply to SciRuby for GSOC 2016 can go through these proposals of previously accepted students to get a better idea of the quality of proposals that we expect. Keep in mind that you can design your proposal as per your needs and style, but going through these should give you a better idea.
 
 * @v0dro - [Increasing the capabilities of daru](https://github.com/v0dro/resume/wiki/Google-Summer-of-Code-2015-proposal-(selected))
+* @abinashmeher999 - [Ruby bindings for SymEngine(previously known as CSymPy)](https://github.com/abinashmeher999/sciruby/wiki/GSoC-2015-Application-Abinash-Meher:-Ruby-bindings-for-CSymPy)
