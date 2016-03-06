@@ -78,10 +78,13 @@ Following are the ideas under this domain:
 - A few of the areas where daru can see improvements are listed below:
   - Implementing functions for directly importing stock market data from sources like Yahoo Finance and Google Finance and loading into a properly time-indexed DataFrame (or maybe even from multiple remote data sources [like in pandas](http://pandas.pydata.org/pandas-docs/version/0.15.2/remote_data.html)). See more details [here](https://gist.github.com/v0dro/1f7e1b80206f84e34331#optional-deliverables).
   - Better support for 'wild' data:
-    - Sorting with missing data present in Vector and DataFrame.
     - More methods for handling missing data: fill_missing, drop_missing, etc.
   - Support for window functions like Hamming window, Hanning window, etc.
   - Time series resampling.
+  - Binary rolling moments (cov and corr).
+  - Exponentially weighted moment functions.
+  - Generic [rolling 'apply'](http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.rolling_apply.html) functions.
+  - Better support for handling of time zones.
 - Students are free to suggest their own ideas for improvements and new functionality. Brownie points for something that will help make daru more useful for web developers (who constitute a majority of the Ruby community).
 - Recommended skills: Proficiency with Ruby and designing Ruby APIs. Knowledge of data analysis tools like pandas in Python or data.frame in R is a bonus.
 
