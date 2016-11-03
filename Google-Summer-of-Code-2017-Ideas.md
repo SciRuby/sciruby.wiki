@@ -40,3 +40,20 @@ Guidelines for mentors to submit projects:
 - If anyone else wants to co-mentor a project, please specify your details along with the mentor's details.
 
 # Project Ideas
+
+## Python Bridge and wrapper libraries
+
+Mrkn will describe later.
+
+## R Bridges and wrapper libraries
+
+Mrkn will describe later.
+
+## Spark Bridge and wrapper libraries
+
+Mrkn will describe later.
+
+## Julia Bridge and wrapper libraries
+
+Mrkn will describe later.
+
