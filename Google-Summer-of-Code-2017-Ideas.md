@@ -49,11 +49,11 @@ Mrkn will describe later.
 
 Mrkn will describe later.
 
-## Spark Bridge and wrapper libraries
+## Julia Bridge and wrapper libraries
 
 Mrkn will describe later.
 
-## Julia Bridge and wrapper libraries
+## Spark Bridge and wrapper libraries
 
 Mrkn will describe later.
 
