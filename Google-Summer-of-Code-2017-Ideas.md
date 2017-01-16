@@ -41,8 +41,29 @@ Guidelines for mentors to submit projects:
 
 # Project Ideas
 
-## Paratext Ruby wrapper
+## NMatrix projects
 
+NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
+
+NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
+
+### Creating the fastest math libraries for Ruby by using the GPU through OpenCL and ArrayFire.
+
+- Mentors: Pjotr Prins (@pjotrp), Alexej (@agisga - confirm), Charles Nutter (@headius - confirm)
+- Almost all laptops have a GPU that can be used to improve mathematical computations. ArrayFire is an abstraction of GPU computing that can work on all platforms. We have a prototype that covers some matrix computations. This GSoC we would like to mature that into a library for SciRuby that can automatically and transparantly ofload computations to the GPU for a number of SciRuby libraries. Ideally support is included both for MRI and JRuby.
+- Recommended skills: this is an advanced and highly visible project. The student should be comfortable with both Ruby and GPU computing.
+
+## Data and Statistics Projects
+
+A colossal amount of data is being generated every minute and having good tools to analyse this data is something that has become an essential feature of any modern language. These projects deal with making Ruby a viable language for data analysis and statistics task.
+
+If you choose to contribute to any of these, you will be exposed to the inner workings of some very useful tools. In addition to this, most of the Ruby community as of now is still waking up to the endless possibilities that Ruby might hold for data analysis, so you will feel an immediate impact of any work that you do in this field. Ruby conferences around the world are opening up to [host talks about data tools in Ruby](https://www.youtube.com/watch?v=nebhnjBiZrY&list=PLdBNOee0vmiJM__IYjFuNl7MM0niT8U8c&index=3), which will give you a great platform to showcase your work and derive long term career benefits from it.
+
+Following are the ideas under this domain:
+
+### Paratext Ruby wrapper
+
+Mentors?
 [Paratext](https://github.com/wiseio/paratext) is a super fast library for reading CSV files. Currently it has wrappers for Python, and having a Ruby wrapper would be a great idea for use in NMatrix and daru. The wrapper must directly interface with the [NMatrix C API](https://github.com/SciRuby/nmatrix/blob/master/ext/nmatrix/nmatrix.h) and should not waste much time in converting data from C to Ruby and back. You will need to understand both the CRuby C API and the NMatrix C API and figure out a way to make them work together. The python wrappers can be used as a reference. [This thread](https://github.com/wiseio/paratext/issues/27) provides further information.
 
 This is not a full summer's worth of work and should ideally be coupled with some other project.
@@ -54,7 +75,9 @@ Difficulty: Intermediate
 
 Mentor: @v0dro
 
-## Rewrite slow parts of daru in Rubex
+### Rewrite slow parts of daru in Rubex
+
+Mentors?
 
 [Daru](https://github.com/sciruby/daru) is a DataFrame library for Ruby. While it has many methods for data wrangling, it is slow for a lot of use cases (check out [these benchmarks](https://github.com/SciRuby/daru/tree/master/benchmarks)). This task will involve figuring out the slow areas of daru and porting them to [Rubex](https://github.com/v0dro/rubex), which is a language for writing C extensions for Ruby.
 
