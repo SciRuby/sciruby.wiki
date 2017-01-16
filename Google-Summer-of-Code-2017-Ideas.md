@@ -51,6 +51,9 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 
 - Mentors: Pjotr Prins (@pjotrp), Alexej (@agisga - confirm), Charles Nutter (@headius - confirm)
 - Almost all laptops have a GPU that can be used to improve mathematical computations. ArrayFire is an abstraction of GPU computing that can work on all platforms. We have a prototype that covers some matrix computations. This GSoC we would like to mature that into a library for SciRuby that can automatically and transparantly ofload computations to the GPU for a number of SciRuby libraries. Ideally support is included both for MRI and JRuby.
+- [ArrayFire-rb](https://github.com/arrayfire/arrayfire-rb) would be a wrapper around [ArrayFire](https://github.com/arrayfire/arrayfire). The architecture is highly inspired from NMatrix and NArray.
+- For JRuby implementation, it would require [ArrayFire-Java](https://github.com/arrayfire/arrayfire-java) that uses JNI(Java Native Interface). ArrayFire-Java doesn't have complete support for BLAS level-3 and LAPACK routines yet. 
+- Benchmarks: This [repo](https://github.com/prasunanand/ArrayFire-rb-benchmark) can be used to benchmark ArrayFire functionalities in Ruby. ArrayFire-rb is around 1e3 to 1e7 faster than NMatrix.
 - Recommended skills: this is an advanced and highly visible project. The student should be comfortable with both Ruby and GPU computing.
 
 ## Data and Statistics Projects
