@@ -47,6 +47,12 @@ NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well 
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
+### Speed up element-wise operations in NMatrix
+
+- Mentors: John Woods (@mohawkjohn)
+- Per [this discussion](https://groups.google.com/forum/#!searchin/sciruby-dev/nmatrix$20element-wise%7Csort:relevance/sciruby-dev/fyBg5F5tIJ4/YMMOkCMnFQAJ), constraints of the Ruby language currently slow down element-wise addition and subtraction for NMatrix objects. There are possibly some work-arounds, described in that email thread. A successful proposal would involve some preliminary research and design work on how to speed up element-wise operations.
+- Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
+
 ### Creating the fastest math libraries for Ruby by using the GPU through OpenCL and ArrayFire.
 
 - Mentors: Pjotr Prins (@pjotrp), Alexej (@agisga - confirm), Charles Nutter (@headius - confirm)
