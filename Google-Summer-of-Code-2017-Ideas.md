@@ -72,7 +72,6 @@ Following are the ideas under this domain:
 
 ### Paratext Ruby wrapper
 
-Mentors?
 [Paratext](https://github.com/wiseio/paratext) is a super fast library for reading CSV files. Currently it has wrappers for Python, and having a Ruby wrapper would be a great idea for use in NMatrix and daru. The wrapper must directly interface with the [NMatrix C API](https://github.com/SciRuby/nmatrix/blob/master/ext/nmatrix/nmatrix.h) and should not waste much time in converting data from C to Ruby and back. You will need to understand both the CRuby C API and the NMatrix C API and figure out a way to make them work together. The python wrappers can be used as a reference. [This thread](https://github.com/wiseio/paratext/issues/27) provides further information.
 
 This is not a full summer's worth of work and should ideally be coupled with some other project.
@@ -85,8 +84,6 @@ Difficulty: Intermediate
 Mentor: @v0dro
 
 ### Rewrite slow parts of daru in Rubex
-
-Mentors?
 
 [Daru](https://github.com/sciruby/daru) is a DataFrame library for Ruby. While it has many methods for data wrangling, it is slow for a lot of use cases (check out [these benchmarks](https://github.com/SciRuby/daru/tree/master/benchmarks)). This task will involve figuring out the slow areas of daru and porting them to [Rubex](https://github.com/v0dro/rubex), which is a language for writing C extensions for Ruby.
 
