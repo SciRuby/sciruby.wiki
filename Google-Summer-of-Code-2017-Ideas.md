@@ -96,6 +96,54 @@ Difficulty: Advanced
 
 Mentor: @v0dro
 
+### Make Daru more ready for integration with modern Web framework
+
+#### Part 1: Import
+
+**Goal**: allow easy creation of dataframes from "real life" data.
+
+Deliverables:
+
+1. micro-framework/base class for easy definition of new importers
+2. importers at least for the following sources (a matter to discuss):
+  * ActiveRecord
+  * Sequel
+  * JSON
+  * Redis
+3. each importer should be independent class (probably subclass of some BaseImporter), it's inclusion into project should allow syntax like `Daru::{DataFrame,Vector}.from_{data_source}(data_source, **options)`
+
+#### Part 2: Export
+
+**Goal**: Symmetrically, we need to be able to export Daru data to "real" environments.
+
+Deliverables:
+
+1. micro-framework/base class for easy definition of new exporters
+2. exporters at least for:
+  * ActiveRecord (bulk insert postprocessed data from CSV to database table is a great showcase)
+  * JSON (for API rendering, including pagination support, e.g. `data_frame.to_json(page: 100, per_page: 10)`)
+  * xlsx, probably
+3. Exporters interface should by symmetrical to importers
+
+#### Part 3: Presentation
+
+**Goal**: using dataframes/vectors, integrate their representation in the web views, agnostic from views library.
+
+Deliverables:
+
+* `daru(dataframe, **options)` helper, which can be called from any view templating/layouting system and returns dataframe formatted into HTML;
+* it should be more sophisticated than current `DataFrame#to_html`
+* it should use some modern JS table component, allowing filtering, sorting and pagination;
+* it should be easy to restyle dataframe (e.g. proper HTML classes should be used while rendering), and make it dynamic (set up endpoints/sources for "next page", for example)
+* `daru_chart(dataframe, **options)` -- helper to output various simple charts in a view template; requirements are the same (stylable, customizable, dynamic)
+
+Difficulty: Intermediate
+
+Skills:
+Pragmatic experience with current state of web development, including Rails & front-end
+
+Mentor: @zverok (with @v0dro and @lokesh being co-mentors)
+
 ## Python Bridge and wrapper libraries
 
 Mrkn will describe later.
