@@ -144,6 +144,37 @@ Pragmatic experience with current state of web development, including Rails & fr
 
 Mentor: @zverok (with @v0dro and @lokesh being co-mentors)
 
+## Software integration
+
+### Create a reproducible deployment system for Ruby/JRuby
+
+- Mentors: Pjotr Prins (@pjotrp), David Thompson (Ruby enthusiast and
+  GNU Guix dev), Raoul Bonnal (@helios)
+
+- In the following FOSDEM presentation Pjotr presents GNU Guix support for
+  Ruby and gems: https://fosdem.org/2016/schedule/event/guixmodules/
+
+GNU Guix is a viable *alternative* to RVM, rbenv, brew and
+bundler. Unlike the other tools, Guix has full reproducibility built in,
+all the way down to glibc, and does away with dependency hell. At this
+point GNU Guix supports four versions of MRI (1.8.7, 2.1.10, 2.2.6 and
+2.3.3) and hundreds of Ruby gems, and builds exist of Ruby on Rails,
+see https://www.gnu.org/software/guix/packages/r.html. GNU
+Guix also has facilities for binary installs of Guix packages without
+administrator privileges, making it the ideal environment for
+education and software development on shared systems by including
+IRuby notebook support.
+
+The project idea for GSoC is to build up on this tooling to add
+support for the SciRuby gems with their dependencies (such as gsl and
+openblas) and make it easy to deploy them and introduce default
+environments for [Travis-CI](https://travis-ci.org/) using Guix binary
+packages.
+
+This is a highly visible project in the Ruby wider community.
+
+- Recommended skills: interest in web development, software integration and deployment, compiler technology, and Ruby and LISP
+
 ## Python Bridge and wrapper libraries
 
 Mrkn will describe later.
