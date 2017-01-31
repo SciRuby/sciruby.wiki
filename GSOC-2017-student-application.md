@@ -20,7 +20,7 @@
 
 1. Please talk a bit about any past GSoC projects in which you have participated. If you've done GSoC before, how could we reach your mentor(s)?
 
-1. Please **propose a project** you would like to work on. Successful proposals will require advanced planning, communication with the project administrators and mentors, and likely a _great deal_ of research on specific methods for achieving your project goals (e.g., what algorithms will you use? What frameworks?). A good place to start is the [Ideas Page](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2016-Ideas). You should also consider lurking on our IRC channel (#sciruby on FreeNode). **Participation in listserv discussions is strongly recommended.**
+1. Please **propose a project** you would like to work on. Successful proposals will require advanced planning, communication with the project administrators and mentors, and likely a _great deal_ of research on specific methods for achieving your project goals (e.g., what algorithms will you use? What frameworks?). A good place to start is the [Ideas Page](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2017-Ideas). You should also consider lurking on our IRC channel (#sciruby on FreeNode). **Participation in listserv discussions is strongly recommended.**
 
 1. Please provide a **specific timeline** for your project from application period until pencils-down. What benchmarks will you set for yourself? The greater the detail on this question and the previous, the better.
 
@@ -30,4 +30,4 @@
 
 1. What else do you think we should have asked but didn't? **Propose a question of your own and answer it here.**
 
-##### **Bonus question:** One aim of the Ruby Science Foundation (SciRuby) is to increase diversity in open source science software development. How do we get more women interested in open source software development and science? How do we get more people from underrepresented groups involved?
+1. **Bonus question: One aim of the Ruby Science Foundation (SciRuby) is to increase diversity in open source science software development. How do we get more women interested in open source software development and science? How do we get more people from underrepresented groups involved?**
