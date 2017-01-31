@@ -1,0 +1,1 @@
+Here are some past successful projects that students applying for GSOC 2017 can use for reference:
