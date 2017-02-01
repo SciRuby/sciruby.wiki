@@ -1,5 +1,11 @@
 Here are some past successful projects that students applying for GSOC 2017 can use for reference:
 
+## Successful applications for GSoC 2016
+
+* @prasunanand - [Port NMatrix to JRuby](https://github.com/prasunanand/resume/blob/master/gsoc2016_application.md)
+* @gau27 - 
+
+## Successful applications for GSoC 2015
 
 * @v0dro - [Increasing the capabilities of daru](https://github.com/v0dro/resume/wiki/Google-Summer-of-Code-2015-proposal-(selected))
 * @abinashmeher999 - [Ruby bindings for SymEngine(previously known as CSymPy)](https://github.com/abinashmeher999/sciruby/wiki/GSoC-2015-Application-Abinash-Meher:-Ruby-bindings-for-CSymPy)
