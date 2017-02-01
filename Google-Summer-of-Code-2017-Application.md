@@ -4,17 +4,17 @@ SciRuby is oriented towards providing science and visualization infrastructure f
 
 # Long Description
 
-We believe that the time for a Ruby science and visualization package has come. Sometimes when a solution of sugar and water becomes super-saturated, from it precipitates a pure, delicious, and diabetes-inducing crystal of sweetness, induced by no more than the tap of a finger. So it is today with numeric and visualization libraries for Ruby.
+The [SciRuby Project](www.sciruby.com) aims to provide comprehensive scientific, numerical, and visualization libraries for the Ruby language, with an emphasis on computational research infrastructure. SciRuby consists of a [fairly large number of gems](https://github.com/sciruby/), including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, ruby-gnuplot, plotrb, Nyaplot, MDArray, daru, rubex, and NMatrix.
 
-The [SciRuby project](www.sciruby.com) is oriented towards providing computational research infrastructure. SciRuby consists of a [fairly large number of gems](https://goo.gl/uWnVub), including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, plotrb, Nyaplot, MDArray, Publisci, Ruby-Band, daru, rubex, and NMatrix.
+NMatrix [has been awarded grants](http://sciruby.com/#acknowledgements) by the [Ruby Association](http://www.ruby.or.jp/en/) in 2012 and 2015, and has a goal of supplying Ruby with a robust, versatile linear algebra library with support for both dense and sparse matrices. Statsample and its related packages aim to provide Ruby with statistical analysis packages, while daru, nyaplot and gnuplotrb take care of data analysis and visualization. Nyaplot was awarded the [Ruby Association Grant in 2014](http://www.ruby.or.jp/en/news/20141106.html), and Rubex and tensorflow.rb [received it in 2016](http://www.ruby.or.jp/en/news/20161121.html).
 
-NMatrix [has been awarded grants](https://goo.gl/zSycrJ) by the [Ruby Association](https://goo.gl/C2Cd3T) in 2012 and 2015, and has a goal of supplying Ruby with a robust, versatile linear algebra library with support for both dense and sparse matrices. Statsample and its related packages aim to provide Ruby with statistical analysis packages, while daru, nyaplot and gnuplotrb take care of data analysis and visualization. Nyaplot was awarded the [Ruby Association Grant in 2014](https://goo.gl/usseDY), and Rubex and tensorflow.rb [received it in 2016](https://goo.gl/QNiMq9).
+A major portion of our gems have been written by GSoC students — including Nyaplot, daru, plotrb, PubliSci, Ruby-Band, statsample-timeseries, and statsample-glm. Others, like minimization, integration and nmatrix, have been overhauled over the course of Summer of Code projects.
 
-Working on SciRuby is a chance to get involved at the ground floor on a project which is viewed as critical by many Rubyists, including Ruby's creator, Matz. In fact, all the grants issued in 2016 by the Ruby Association have gone to scientific projects. We are now making a concious shift towards use of scientific tools for web developers since Ruby is primarily used in that domain. Our ideas this year related to better packaging of libraries and web analytics are proof of this matter. Since we are first and foremost a science-related project, we expect successful student projects to lead to publications. Better yet, students might get to see their code go into orbit, or used to save lives in biomedical research.
+Working on SciRuby is a chance to get involved at the ground floor of a project which is viewed as critical by many Rubyists, including Ruby's creator, Matz. Further, since we are first and foremost a science-related project, we expect successful student projects to lead to publications. Better yet, students might get to see their code go into orbit, or used to save lives in biomedical research.
 
 # Why does your org want to participate in Google Summer of Code? (1000 char)
 
-Our organization consists mostly of working scientists and engineers, who — as with nearly anyone who contributes to open source software — are often more focused on their own research projects' short-term needs than on contributing to scientific computing infrastructure. Scientists tend to write one-off code for their research — code which will never, or can never, be used for any other project. SciRuby's existence facilitates contributions to the common infrastructure by those who have the interest; as with any community, it creates opportunities for collaborations.
+Our organization consists mostly of working scientists and engineers, who &mdash; as with nearly anyone who contributes to open source software &mdash; are often more focused on their own research projects' short-term needs than on contributing to scientific computing infrastructure. Scientists tend to write one-off code for their research &mdash; code which will never, or can never, be used for any other project. SciRuby's existence facilitates contributions to the common infrastructure by those who have the interest; as with any community, it creates opportunities for collaborations.
 
 Google Summer of Code acts as a catalyst for both student and non-student contributors. By seeking out "sometimes" contributors and convincing them to commit to mentoring, we transform our sometimes contributors into regular contributors. Most mentors and students stick around between summers. Interestingly, many of our potential mentors this year, including the GSOC admin, have been students with SciRuby previously.
 
@@ -24,31 +24,45 @@ Google Summer of Code acts as a catalyst for both student and non-student contri
 
 # How will you keep mentors engaged with their students? (1000 char)
 
-Our plan has always been to ensure that we have more than one mentor lined up for each project. We expect our mentors to provide a minimum level of investment — such as providing a write-up for an idea that individual can mentor on our ideas page — and those who do not provide that investment are not assigned as primary mentors for students (they may participate in backup mentoring roles). We would rather accept fewer students than assign students to absentee mentors, and we have given some slots away every year we participated. So far, this strategy has proved successful, and we have never lost a primary mentor.
+Our plan has always been to ensure that we have more than one mentor lined up for each project. We expect our mentors to provide a minimum level of investment &mdash; such as providing a write-up for an idea that individual can mentor on our ideas page — and those who do not provide that investment are not assigned as primary mentors for students (they may participate in backup mentoring roles). We would rather accept fewer students than assign students to absentee mentors, and we have given some slots away every year we participated. So far, this strategy has proved successful, and we have never lost a primary mentor.
 
-It is noteworthy that most of our mentors this year have either mentored with us previously, or have been deeply involved with the projects that they will now be mentoring. Atleast three of this year's mentors are previous GSOC students who have now chosen to mentor and enhance the projects they had started previously.
+Historically, our mentors in any given year have either mentored with us in prior years, or have been deeply involved with the projects that they will now be mentoring &mdash; a trend that continues in 2017. This year, at least three of this year's mentors are previous GSOC students who have now chosen to mentor and enhance the projects they had started previously.
 
 # How will you help your students stay on schedule to complete their projects? (1000 char)
 
-Incomplete projects have never been a problem for us. We have had some cases where there was friction between students and mentors, and have worked successfully to resolve them. In general, we've found that rather than having a short checklist where every item must be met, it is beneficial to expect students to meet *most* of a slightly longer checklist (coding is always a must). Students may thus work independently and don't feel over-managed.
+Incomplete projects have only once been a problem for us. We have had some cases where there was friction between students and mentors, and have worked successfully to resolve them. In general, we've found that rather than having a short checklist where every item must be met, it is beneficial to expect students to meet *most* of a slightly longer checklist (coding is always a must). Students may thus work independently and don't feel over-managed.
 
 Another problem is with students who incorrectly say they don't have other commitments during GSoC. Instead of general queries about other commitments, we pose specific questions about summer classes, vacations or internships. Asking these questions avoids difficult situations and ensures a level field. More importantly, it keeps us from having to make tough decisions about failing students who may have mistaken the rules due to language barriers; it's easier to simply not accept a student than to fail one once accepted.
 
+Nevertheless, we are changing our criteria for failing students this year. Though a fail has only been considered in a single case, it has become clear that students who are passed inappropriately do not learn from the experience. We expect issuing failing grades to continue to be rare, based on our application process and acceptance criteria, but intend to use it somewhat more aggressively in the future.
+
 # How will you get your students involved in your community during GSoC? (1000 char)
 
-Google Group and IRC participation and blogging are mandatory on our student requirements. Since the last two years, we have made prior code pull requests mandatory, with documentation contributions as bonuses. We provide many simple issues (e.g. https://goo.gl/2NDiQ3) in our trackers, which students may use as starting points. Greater consideration will be given to those students who participated consistently for many months over those who show up closer to the application period, but our primary goal is to gauge whether students can sit down and crank out code. Regular blogging about progress is also a requirement.
+Google Group and IRC participation and blogging are mandatory for students and mentors. We require that all students submit pull requests (including code, but with bonus points for improving documentation), and find that this mandate ensures applicants are fully engaged. We provide many simple issues (e.g. https://github.com/SciRuby/daru/issues) in our trackers, which students may use as starting points. Greater consideration will be given to those students who participated consistently for many months over those who show up closer to the application period, but our primary goal is to gauge whether students can sit down and crank out code. Regular blogging about progress is also a requirement.
 
-We encourage Google Group discussions *rather than emailing mentors privately*. The goal is to eliminate appearances of favoritism and to allow students to collaborate on proposals. Accepted students have often gotten some of their best ideas from discussions with other applicants (e.g. https://goo.gl/V5ntVU). Those unwilling to collaborate are generally seen as a bad fit for our community.
+We encourage Google Group discussions *rather than emailing mentors privately*. The goal is to eliminate appearances of favoritism and to allow students to collaborate on proposals. Accepted students have often gotten some of their best ideas from discussions with other applicants (e.g. https://groups.google.com/forum/#!topic/sciruby-dev/Cb59l2sFlhU). Those unwilling to collaborate are generally seen as a poor fit for our community.
 
 # How will you keep students involved with your community after GSoC? (1000 char)
 
-Clearly, one of the hardest parts of running a volunteer-based project is ensuring continued participation. It is particularly difficult — psychologically speaking — to enable students to find intrinsic motivations to participate once they have been provided with an extrinsic motivation (money).
+Clearly, one of the hardest parts of running a volunteer-based project is ensuring continued participation. It is particularly difficult &mdash; psychologically speaking &mdash; to enable students to find intrinsic motivations to participate once they have been provided with an extrinsic motivation (money).
 
-As such, we never treat money as the carrot, nor the withholding of money as the stick; the reward is the experience. If students enjoy their time with us, they are likely to come back in the future and contribute - or participate in other projects. Our community has greatly expanded since GSoC 2016 and we now have the Ruby Association and companies like Speee Inc. providing funding and mentorship for SciRuby projects.
+As such, we never treat money as the carrot, nor the withholding of money as the stick; the reward is the experience. If students enjoy their time with us, they are likely to come back in the future and contribute &mdash; or participate in other projects. Our community has greatly expanded since GSoC 2016 and we now have the Ruby Association and various private companies providing funding and mentorship for SciRuby projects.
 
 Proof of our student retention methods paying off can be seen in the fact that many of our current mentors, including the org admin, are past students. These results show that SciRuby is able to use GSoC as an effective catalyst for transforming students into full participants.
 
 # For each year your organization has participated, provide the counts of successful and total students.
+
+* 2013: Monica Dragan (with PhyloSoC), Alberto Arrigoni, Ankur Goel, Will Strinz, Wan Zuhao
+* 2014: Nishida Naoki, Rajat Kapoor, Magdalen Berns, Lahiru Lasundun
+* 2015: Alexej Gossman, Will Levine, Ivan Evgrafov, Abinash Meher, Sameer Deshmukh
+* 2016: Prasun Anand, Gaurav Tamba, Lokesh Sharma, Rajith Vidanaarachchi
+
 # Has your org been accepted as a mentor org in Google Summer of Code before?
+
+Yes.
+
 # What year was your project started?
+
+2010
+
 # Anything else we should know?
