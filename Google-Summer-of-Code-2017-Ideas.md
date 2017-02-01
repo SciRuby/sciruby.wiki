@@ -175,6 +175,12 @@ This is a highly visible project in the Ruby wider community.
 
 - Recommended skills: interest in web development, software integration and deployment, compiler technology, and Ruby and LISP
 
+## Machine Learning Library for Ruby
+
+* mentors - 
+* Its high time for Ruby to have its own Machine Learning Library with off-the-shelf
+algorithms like scikit-learn.
+
 ## Python Bridge and wrapper libraries
 
 Mrkn will describe later.
