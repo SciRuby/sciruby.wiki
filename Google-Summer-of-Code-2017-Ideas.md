@@ -202,3 +202,18 @@ Mrkn will describe later.
 ### Introducing magic command like IPython
 
 TBD.
+
+## Space Projects
+
+### Overhaul SpiceRub and continue porting NASA CSPICE Routines
+
+SpiceRub was a GSoC 2016 project which aimed to create a Ruby wrapper around NASA's important CSPICE Library. Since SPICE has a large number of routines and the C extensions had to be written from scratch, a subset of the available routines considered most important at the time was ported along with the basic C backbone leveraging NMatrix's C API. While SpiceRub can currently perform many ephemerides calculations via a clean Ruby interface, many of the functions are ported directly as per the SPICE API, which is not a very convenient API to have to use in Ruby. 
+
+- Mentors: John Woods (@mohawkjohn)
+- Currently the project won't build in recent Ruby versions due to an incompatibility with the NMatrix C API. As we may expect projects in the future to leverage NMatrix's C API for performance gains, this perpetual bug would be better seen resolved. Refer to [this](https://github.com/gau27/spice_rub/issues/14) and [this](https://github.com/SciRuby/nmatrix/issues/538) for more information.
+- Expanding on the Geometry Finder Subsystem routines towards a Ruby-like API. [Reference.](https://naif.jpl.nasa.gov/pub/naif/self_training/individual_docs/25_geometry_finder.pdf)
+- Model SPICE Datatypes (Such as [Time Windows](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/req/windows.html)) into a Ruby object to allow seamless interconversion between the two.
+- Increasing the routine coverage of SPICE by writing more C extensions.
+- Setting up a convenient distribution/installation system (CSPICE is only available as a statically linkable library as of now)
+
+- Recommended skills: C and Ruby, with an emphasis on writing Ruby-C extensions. There is extensive [documentation](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/index.html) on the SPICE Website, as well as tutorials for concepts involved.
