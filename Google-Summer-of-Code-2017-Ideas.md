@@ -181,21 +181,25 @@ This is a highly visible project in the Ruby wider community.
 * Its high time for Ruby to have its own Machine Learning Library with off-the-shelf
 algorithms like scikit-learn.
 
-## Python Bridge and wrapper libraries
+## Bridge libraries for major data analysis systems
 
-Mrkn will describe later.
+Now Ruby is very popular in Web field, but not popular in data science field.
+The reason is that we cannot conduct a data science workflow practically by tools provided in Ruby ecosystem.
+So people, even Rubyists use Python and R for the purpose.
 
-## R Bridges and wrapper libraries
+I (@mrkn) want to change the current situation.
+I believe that the key is the existence of practically usable tools such as pandas and scikit-learn.
+So I want to provide such tools for Ruby as soon as possible.
 
-Mrkn will describe later.
+(under construction)
 
-## Julia Bridge and wrapper libraries
+### Bridges for PyData
 
-Mrkn will describe later.
+### Bridges for R
 
-## Spark Bridge and wrapper libraries
+### Bridges for Julia
 
-Mrkn will describe later.
+### Bridges for Stan
 
 ## IRuby improvements
 
