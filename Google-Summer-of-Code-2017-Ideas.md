@@ -181,25 +181,57 @@ This is a highly visible project in the Ruby wider community.
 * Its high time for Ruby to have its own Machine Learning Library with off-the-shelf
 algorithms like scikit-learn.
 
-## Bridge libraries for major data analysis systems
+Now Ruby is very popular for Web system and Infrastructure as Code, but not for data science tasks.
+We cannot conduct a generic workflow of a data science task by using tools provided in Ruby ecosystem.
+It is the reason why people, even Rubyists select Python and R.
 
-Now Ruby is very popular in Web field, but not popular in data science field.
-The reason is that we cannot conduct a data science workflow practically by tools provided in Ruby ecosystem.
-So people, even Rubyists use Python and R for the purpose.
+Providing bridge libraries to major data science systems is one way to make Ruby usable for data science tasks.
+It can be realized faster than developing the original tools such as nmatrix, daru, and original ML libraries because numpy, pandas, and scikit-learn are already mature.
+Moreover many companies already have data science systems built on Python or R even if their main products are built by Ruby. Bridge libraries allow us to keep using the existing systems.
 
-I (@mrkn) want to change the current situation.
-I believe that the key is the existence of practically usable tools such as pandas and scikit-learn.
-So I want to provide such tools for Ruby as soon as possible.
+I (@mrkn) believe bridge libraries are the best way to provide practical tools for data science to Rubyists at the present time. So I'm working for the development of bridge libraries for the base language systems of Python, R, and Julia.
 
-(under construction)
+The followings are the ideas shuild be built on the such base bridge libraries:
 
-### Bridges for PyData
+### Bridges for PyData libraries
 
-### Bridges for R
+PyData is defacto standard system for data science tasks.
+There are a lot of libraries in Python ecosystem, but the common set is not so large.  The following libraries may be heavily used by most cases:
 
-### Bridges for Julia
+- pandas
+- xray
+- matplotlib
+- seaborn
+- scikit-learn
+- gensim
+- nltk
+- Pillow
+- scikit-image
+- etc.
 
-### Bridges for Stan
+Skills: Understanding of Ruby and its extension library's APIs, Python and its extension library's APIs, FFI, experience of library you select
+
+### Bridges for R libraries
+
+R is also defacto standard programming language for data science tasks.
+
+- dplyr
+- tidyr
+- vars
+- forecast
+- tseries
+- ggplot2
+- etc.
+
+Skills: Understanding of Ruby and its extension library's APIs, R and its extension library's APIs, FFI, experience of library you select
+
+### Bridges for Julia libraries
+
+Julia is high-level dynamic programming language designed for scientific computing usecases.  Julia program is easy to read as it can be executed faster than C and Fortran.
+I believe Julia is next defacto standard programming language for data science tasks.
+So supporting Julia now brings a big advantage for the future use.
+
+Skills: Understanding of Ruby and its extension library's APIs, Julia and its FFI APIs, experience of library you select
 
 ## IRuby improvements
 
