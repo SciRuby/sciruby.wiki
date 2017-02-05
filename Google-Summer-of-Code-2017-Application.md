@@ -1,10 +1,8 @@
 # Short Description
 
-SciRuby is oriented towards providing science and visualization infrastructure for the Ruby Programming Language. We develop and maintain several libraries for this purpose.
+SciRuby is oriented towards providing science, numerical, and visualization infrastructure for the Ruby Programming Language. We develop and maintain several libraries for this purpose.
 
 # Long Description
-
-We believe that the time for a Ruby science and visualization package has come. Sometimes when a solution of sugar and water becomes super-saturated, from it precipitates a pure, delicious, and diabetes-inducing crystal of sweetness, induced by no more than the tap of a finger. So it is today with numeric and visualization libraries for Ruby.
 
 The [SciRuby project](www.sciruby.com) is oriented towards providing computational research infrastructure. SciRuby consists of a [fairly large number of gems](https://goo.gl/uWnVub), including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, plotrb, Nyaplot, MDArray, Publisci, Ruby-Band, daru, rubex, and NMatrix.
 
@@ -26,7 +24,7 @@ Google Summer of Code acts as a catalyst for both student and non-student contri
 
 # How will you keep mentors engaged with their students? (1000 char)
 
-Our plan has always been to ensure that we have more than one mentor lined up for each project. We expect our mentors to provide a minimum level of investment &mdash; such as providing a write-up for an idea that individual can mentor on our ideas page — and those who do not provide that investment are not assigned as primary mentors for students (they may participate in backup mentoring roles). We would rather accept fewer students than assign students to absentee mentors, and we have given some slots away every year we participated. So far, this strategy has proved successful, and we have never lost a primary mentor.
+Our plan has always been to ensure that we have more than one mentor lined up for each project. We expect our mentors to provide a minimum level of investment &mdash; such as providing a write-up for an idea that individual can mentor on our ideas page &mdash; and those who do not provide that investment are not assigned as primary mentors for students (they may participate in backup mentoring roles). We would rather accept fewer students than assign students to absentee mentors, and we have given some slots away every year we participated. So far, this strategy has proved successful, and we have never lost a primary mentor.
 
 Historically, our mentors in any given year have either mentored with us in prior years, or have been deeply involved with the projects that they will now be mentoring &mdash; a trend that continues in 2017. This year, at least three of this year's mentors are previous GSOC students who have now chosen to mentor and enhance the projects they had started previously.
 
@@ -34,9 +32,7 @@ Historically, our mentors in any given year have either mentored with us in prio
 
 Incomplete projects have only once been a problem for us. We have had some cases where there was friction between students and mentors, and have worked successfully to resolve them. In general, we've found that rather than having a short checklist where every item must be met, it is beneficial to expect students to meet *most* of a slightly longer checklist (coding is a must). Students may thus work independently and don't feel over-managed.
 
-Another problem is with students who incorrectly say they don't have other commitments during GSoC. Instead of general queries about other commitments, we pose specific questions about summer classes, vacations or internships. Asking these questions avoids difficult situations and ensures a level field. More importantly, it keeps us from having to make tough decisions about failing students who may have mistaken the rules due to language barriers; it's easier to simply not accept a student than to fail one once accepted.
-
-Nevertheless, we are changing our criteria for failing students this year. Though a fail has only been considered in a single case, it has become clear that students who are passed inappropriately do not learn from the experience. We expect issuing failing grades to continue to be rare, based on our application process and acceptance criteria, but intend to use it somewhat more aggressively in the future.
+Another problem is with students who incorrectly say they don't have other commitments during GSoC. Instead of general queries about other commitments, we pose specific questions about summer classes, vacations or internships. Asking these questions avoids difficult situations and ensures a level field. More importantly, it keeps us from having to make tough decisions about failing students who may have mistaken the rules due to language barriers; it's fairer to simply not accept a student than to fail one once accepted.
 
 # How will you get your students involved in your community during GSoC? (1000 char)
 
@@ -46,9 +42,9 @@ We encourage Google Group discussions *rather than emailing mentors privately*. 
 
 # How will you keep students involved with your community after GSoC? (1000 char)
 
-Clearly, one of the hardest parts of running a volunteer-based project is ensuring continued participation. It is particularly difficult - psychologically speaking - to enable students to find intrinsic motivations to participate once they have been provided with an extrinsic motivation (money).
+Clearly, one of the hardest parts of running a volunteer-based project is ensuring continued participation. It is particularly difficult &mdash; psychologically speaking &mdash; to enable students to find intrinsic motivations to participate once they have been provided with an extrinsic motivation (money).
 
-As such, we never treat money as the carrot, nor the withholding of money as the stick; the reward is the experience. If students enjoy their time with us, they are likely to come back in the future and contribute - or participate in other projects. Our community has greatly expanded since GSoC 2016 and we now have the Ruby Association and various private companies providing funding and mentorship for SciRuby projects.
+As such, we never treat money as the carrot, nor the withholding of money as the stick; the reward is the experience. If students enjoy their time with us, they are likely to come back in the future and contribute &mdash; or participate in other projects. Our community has greatly expanded since GSOC 2016 and we now have the Ruby Association and various private companies providing funding and mentorship for SciRuby projects.
 
 Proof of our student retention methods paying off can be seen in the fact that many of our current mentors, including the org admin, are past students. These results show that SciRuby is able to use GSoC as an effective catalyst for transforming students into full participants.
 
@@ -70,3 +66,5 @@ Yes.
 # Anything else we should know?
 
 We believe in creating an environment which is welcoming for underrepresented groups. We filter applicants by asking a specific "bonus" question (https://goo.gl/adNHU5). If applicants make a joke (not uncommon), we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. A number of applicants provided insightful responses immediately. We do not accept students who are likely to create a hostile environment for others.
+
+We recognize that we have a particularly low failure rate, which we believe derives from our application process and mentoring system. With only one exception, which involved extenuating circumstances, every student has achieved the major goals set for their projects.
