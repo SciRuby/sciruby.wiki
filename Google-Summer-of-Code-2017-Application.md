@@ -65,6 +65,6 @@ Yes.
 
 # Anything else we should know?
 
-We believe in creating an environment which is welcoming for underrepresented groups. We filter applicants by asking a specific "bonus" question (https://goo.gl/adNHU5). If applicants make a joke (not uncommon), we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. A number of applicants provided insightful responses immediately. We do not accept students who are likely to create a hostile environment for others.
+We support diversity. We filter applicants by asking a specific "bonus" question (https://goo.gl/adNHU5). If applicants make a joke, we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. Students who might create a hostile environment for others are rejected.
 
-We recognize that we have a particularly low failure rate, which we believe derives from our application process and mentoring system. With only one exception, which involved extenuating circumstances, every student has achieved the major goals set for their projects.
+We believe our low failure rate derives from our application and mentoring systems. With only one exception (involving extenuating circumstances), every student has achieved their major goals.
