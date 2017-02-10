@@ -177,7 +177,6 @@ This is a highly visible project in the Ruby wider community.
 
 ## Machine Learning Library for Ruby
 
-* mentors - 
 * Its high time for Ruby to have its own Machine Learning Library with off-the-shelf
 algorithms like scikit-learn.
 
@@ -191,7 +190,7 @@ Moreover many companies already have data science systems built on Python or R e
 
 I (@mrkn) believe bridge libraries are the best way to provide practical tools for data science to Rubyists at the present time. So I'm working for the development of bridge libraries for the base language systems of Python, R, and Julia.
 
-The followings are the ideas shuild be built on the such base bridge libraries:
+The followings are the ideas should be built on the such base bridge libraries:
 
 ### Bridges for PyData libraries
 
@@ -211,6 +210,8 @@ There are a lot of libraries in Python ecosystem, but the common set is not so l
 
 Skills: Understanding of Ruby and its extension library's APIs, Python and its extension library's APIs, FFI, experience of library you select
 
+Mentors: @mrkn
+
 ### Bridges for R libraries
 
 R is also defacto standard programming language for data science tasks.
@@ -225,6 +226,8 @@ R is also defacto standard programming language for data science tasks.
 
 Skills: Understanding of Ruby and its extension library's APIs, R and its extension library's APIs, FFI, experience of library you select
 
+Mentors: @mrkn
+
 ### Bridges for Julia libraries
 
 Julia is high-level dynamic programming language designed for scientific computing usecases.  Julia program is easy to read as it can be executed faster than C and Fortran.
@@ -232,6 +235,8 @@ I believe Julia is next defacto standard programming language for data science t
 So supporting Julia now brings a big advantage for the future use.
 
 Skills: Understanding of Ruby and its extension library's APIs, Julia and its FFI APIs, experience of library you select
+
+Mentors: @mrkn
 
 ## IRuby improvements
 
