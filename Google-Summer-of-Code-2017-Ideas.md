@@ -62,6 +62,19 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - Benchmarks: This [repo](https://github.com/prasunanand/ArrayFire-rb-benchmark) can be used to benchmark ArrayFire functionalities in Ruby. ArrayFire-rb is around 1e3 to 1e7 times faster than NMatrix.
 - Recommended skills: this is an advanced and highly visible project. The student should be comfortable with both Ruby and GPU computing.
 
+## Visualization Projects
+
+### Ruby Matplotlib
+
+There are several data visualization packages for Ruby: Nyaplot, Ruby-gnuplot, Rubyvis, etc. However, none of these is as straightforward to use as Matplotlib and Pyplot in Python, nor as simple as the plotting routines in Matlab/Octave.
+
+Ruby needs a native plotting capability. In the past, we've briefly explored extending Matplotlib to work directly in Ruby ([see discussion, including link therein](https://groups.google.com/forum/#!searchin/sciruby-dev/matplotlib%7Csort:date/sciruby-dev/fyBg5F5tIJ4/MVfSCK7hAwAJ)), but found that it's too tightly integrated with Python. We propose the creation of an abstracted Matplotlib, designed to be available for any language, but with the facility of the Matlab/Matplotlib APIs. The first available API would be in Ruby.
+
+To be clear, this is a larger project than can be accomplished in one Google Summer of Code. SciRuby is prepared to allocate funds for ongoing support &mdash; either for the student who is accepted for this project idea, or for another. We are also prepared to provide support for applications for Ruby Association grants subsequent to GSOC.
+
+* Mentors: John Woods (@mohawkjohn)
+* Languages: Comfort with C/C++ and Ruby highly recommended
+
 ## Data and Statistics Projects
 
 A colossal amount of data is being generated every minute and having good tools to analyse this data is something that has become an essential feature of any modern language. These projects deal with making Ruby a viable language for data analysis and statistics task.
