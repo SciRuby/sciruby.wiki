@@ -62,6 +62,16 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - Benchmarks: This [repo](https://github.com/prasunanand/ArrayFire-rb-benchmark) can be used to benchmark ArrayFire functionalities in Ruby. ArrayFire-rb is around 1e3 to 1e7 times faster than NMatrix.
 - Recommended skills: this is an advanced and highly visible project. The student should be comfortable with both Ruby and GPU computing.
 
+### Tensor methods for NMatrix
+
+- Mentors: Alexej Gossmann (@agisga)
+- This project involves either adding tensor methods to NMatrix or building a separate gem (NTensor or something). There seems to be a great lack of tensor libraries available to the scientific community, apart from a couple Matlab toolboxes (but not everyone has access to Matlab, or has any desire to use it). E.g., see this article: <https://www.oreilly.com/ideas/lets-build-open-source-tensor-libraries-for-data-science>.
+- A tensor is essentially a multidimensional array, which NMatrix has already some support for. This project would involve:
+  1. Implementation of basic tensor operations, such as outer product, n-mode product, slicing, matricization, etc.
+  2. Implementation of tensor decompositions, such as CANDECOMP/PARAFAC, Tucker, higher-order SVD, etc.
+  3. Implementation of further tensor methods used in machine learning / data science, such as tensor regression.
+- Skills: the student should be able to understand very well [Kolda&Bader "Tensor Decompositions and Applications"](http://epubs.siam.org/doi/abs/10.1137/07070111X?journalCode=siread&).
+
 ## Visualization Projects
 
 ### Ruby Matplotlib
