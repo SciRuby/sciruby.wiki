@@ -25,4 +25,7 @@ Your subproject or gem:
 * Should be compatible with NMatrix if implemented for use with MRI/YARV.
 * Should be compatible with MDArray if implemented for use with JRuby.
 
+While not required, it is suggested that your project
+* Should adhere to the [Ruby style guide](https://github.com/bbatsov/ruby-style-guide) utilized by [Rubocop](https://github.com/github/rubocop-github).
+
 This is a draft.
