@@ -1,6 +1,6 @@
 This document describes what your gem or subproject needs in order to be promoted as an official SciRuby library.
 
-Your subproject or gem:
+## Your subproject or gem:
 
 * Should utilize [semantic versioning](http://semver.org/), unless alpha status. NMatrix uses the following scheme:
   * 0.0.x for the initial alpha releases (subsequent may use
@@ -25,7 +25,8 @@ Your subproject or gem:
 * Should be compatible with NMatrix if implemented for use with MRI/YARV.
 * Should be compatible with MDArray if implemented for use with JRuby.
 
-While not required, it is suggested that your project
+## While not required, it is suggested that your project
 * Should adhere to the [Ruby style guide](https://github.com/bbatsov/ruby-style-guide) utilized by [Rubocop](https://github.com/github/rubocop-github).
 
+## Draft status
 This is a draft.
