@@ -56,6 +56,16 @@ Find more issues at [issue-tracker](https://github.com/sciruby/daru-io/issues)
 
 ### daru-view
 
+1. Clean up and improve the code quality. Try to Remove the disabled rubocop in the code.
+2. Add more testcases for Google charts, HighCharts, Nyaplot, data-tables and improve the coverage report.
+3. Improve documentation and add examples to demonstrate the feature.
+4. Improve IRuby notebook examples present in specs/dummy_iruby folder.
+5. Add more examples in [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view) for different Ruby web app 
+frameworks.
+6. Add Hanami web app and demonstrate the features of daru-view (similar to the rails, sinatra, nanoc) in [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view) repo.  
+ 
+Find more issues at [issue-tracker](https://github.com/sciruby/daru-view/issues)
+
 ### nmatrix
 
 ### statsample
