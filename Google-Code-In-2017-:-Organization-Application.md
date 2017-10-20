@@ -9,7 +9,9 @@
 
 Q: Why does your organization want to participate in Google Code-in 2017?
 
-A: (Max 500 characters)
+A: Our organization consists mostly of working scientists and engineers, who — as with nearly anyone who contributes to open source software — are often more focused on their own research projects' short-term needs than on contributing to scientific computing infrastructure. Scientists tend to write one-off code for their research — code which will never, or can never, be used for any other project. SciRuby's existence facilitates contributions to the common infrastructure by those who have the interest; as with any community, it creates opportunities for collaborations.
+
+We perceive Google Code-in as a medium through which the student contributors can be made aware of the existing SciRuby projects, while also familiarizing them with the workflow of open-source projects and best-practices. By seeking out "sometimes" contributors and convincing them to commit to mentoring, we transform our sometimes contributors into regular contributors. Most mentors and students stick around between summers. Interestingly, many of our potential mentors this year, including the GSOC admin, have been students with SciRuby previously.
 
 Q: How has your organization prepared for Google Code-in 2017?
 
@@ -33,11 +35,11 @@ A:
 
 Q: How many mentors have committed to participate?
 
-A:
+A: 4-8
 
 Q: How do you plan to deal with any holidays or vacations mentors may have planned during the contest period?
 
-A: (Max 500 characters)
+A: Our plan has always been to ensure that we have more than one mentor lined up for each project. We expect our primary mentors to actively mentor their project idea for entirety of the program's timeline. In case of any vacations that might be taken by primary mentors, they are expected to inform the community beforehand to ensure that one of the secondary mentors take up their role during their absence.
 
 Q: How do you plan to deal with unresponsive mentors?
 
@@ -66,7 +68,11 @@ A: SciRuby is oriented towards providing science and visualization infrastructur
 
 Q: Long Description (An overview of your organization. May include limited Markdown.)
 
-A: (Max 1500 characters)
+A: The [SciRuby project](www.sciruby.com) is oriented towards providing computational research infrastructure for the Ruby Programming Language. SciRuby consists of a [fairly large number of gems](https://goo.gl/uWnVub), including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, plotrb, Nyaplot, MDArray, Publisci, Ruby-Band, daru, rubex, and NMatrix.
+
+NMatrix [has been awarded grants](https://goo.gl/zSycrJ) by the [Ruby Association](https://goo.gl/C2Cd3T) in 2012 and 2015, and has a goal of supplying Ruby with a robust, versatile linear algebra library with support for both dense and sparse matrices. Statsample and its related packages aim to provide Ruby with statistical analysis packages, while daru, nyaplot and gnuplotrb take care of data analysis and visualization. Nyaplot was awarded the [Ruby Association Grant in 2014](https://goo.gl/usseDY), and Rubex and tensorflow.rb [received it in 2016](https://goo.gl/QNiMq9). As a result of the work done in GSoC 2017, daru has expanded with introduction of 2 new plugin-gems : [daru-io](https://github.com/SciRuby/daru-io) for Import/Export of data and [daru-view](https://github.com/SciRuby/daru-view) for visualizing data.
+
+Working on SciRuby is a chance to get involved at the ground floor on a project which is viewed as critical by many Rubyists, including Ruby's creator, Matz. In fact, all the grants issued in 2016 by the Ruby Association (which is headed by Matz) have gone to scientific projects.
 
 - Tags : ruby, science, web, data, gpu
 - Programming Languages and Technologies : Ruby
