@@ -81,7 +81,7 @@ Mentors : [Arafat Khan](https://github.com/arafatk), [Sameer Deshmukh](https://g
 
 ### tensorflow.rb
 
-Repository link : https://github.com/somaticio/tensorflow.rb
+Repository link : https://github.com/somaticio/tensorflow.rb           
 Mentors : [Arafat Khan](https://github.com/arafatk)
 
 1. [Issue #102](https://github.com/somaticio/tensorflow.rb/issues/102) Resolve Installation issues across Multiple platforms and release docker containers.     
