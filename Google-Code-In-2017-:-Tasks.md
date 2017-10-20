@@ -26,6 +26,8 @@ To contribute to a project of your choice,
 
 Repository link : https://github.com/sciruby/daru
 
+Mentors : [Sameer Deshmukh](https://github.com/v0dro), [Victor Shepelev](https://github.com/zverok), [Lokesh Sharma](https://github.com/lokeshh), [Athitya Kumar](https://github.com/athityakumar), [Shekhar Prasad Rajak](https://github.com/Shekharrajak/)
+
 1. [Issue #206](https://github.com/SciRuby/daru/issues/206) : Add support for `reset_index` method for `Daru::DataFrame`.
 2. [Issue #234](https://github.com/SciRuby/daru/issues/234) : Add support for joining 2 `Daru::DataFrame`s by index.
 3. [Issue #358](https://github.com/SciRuby/daru/issues/358) : Add support for `Daru::DataFrame#pivot_table` method to retain the `group_by` columns.
@@ -37,6 +39,8 @@ Find more issues at [issue-tracker](https://github.com/sciruby/daru/issues)
 ### daru-io
 
 Repository link : https://github.com/sciruby/daru-io
+
+Mentors : [Sameer Deshmukh](https://github.com/v0dro), [Victor Shepelev](https://github.com/zverok), [Lokesh Sharma](https://github.com/lokeshh), [Athitya Kumar](https://github.com/athityakumar), [Shekhar Prasad Rajak](https://github.com/Shekharrajak/)
 
 1. [Issue #36](https://github.com/SciRuby/daru-io/issues/36) : Add support for parsing row names (index) in XLSX Importer.
 2. [Issue #36](https://github.com/SciRuby/daru-io/issues/36) : Add support for handling formulas in XLSX Importer.
