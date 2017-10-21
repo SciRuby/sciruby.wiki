@@ -72,12 +72,13 @@ frameworks.
 Find more issues at [issue-tracker](https://github.com/sciruby/daru-view/issues)
 
 ### nmatrix
+Repository link : https://github.com/SciRuby/nmatrix
 Mentors : [Arafat Khan](https://github.com/arafatk), [Sameer Deshmukh](https://github.com/v0dro)
 
 1. [Issue #588](https://github.com/SciRuby/nmatrix/issues/588) Add specs for spec for NMatrix::IO::Matlab.
 2. [Issue #595](https://github.com/SciRuby/nmatrix/issues/595) Update to new TypedData system
 
-### statsample
+Find more issues at [issue-tracker](https://github.com/sciruby/nmatrix/issues)
 
 ### tensorflow.rb
 
@@ -89,4 +90,4 @@ Mentors : [Arafat Khan](https://github.com/arafatk)
 3. [Issue #82](https://github.com/somaticio/tensorflow.rb/issues/88) Resolve issues with Strings and add support for multi dimensional string tensors. 
 4. [Issue #68](https://github.com/somaticio/tensorflow.rb/issues/68) Create a basic usage tutorial in Ruby with multiple examples and using other sciruby libraries too for visualisation, plotting etc. 
 
-
+Find more issues at [issue tracker](https://github.com/somaticio/tensorflow.rb/issues)
