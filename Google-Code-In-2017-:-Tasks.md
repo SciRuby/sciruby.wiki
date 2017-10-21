@@ -72,7 +72,9 @@ frameworks.
 Find more issues at [issue-tracker](https://github.com/sciruby/daru-view/issues)
 
 ### nmatrix
+
 Repository link : https://github.com/SciRuby/nmatrix
+
 Mentors : [Arafat Khan](https://github.com/arafatk), [Sameer Deshmukh](https://github.com/v0dro)
 
 1. [Issue #588](https://github.com/SciRuby/nmatrix/issues/588) Add specs for spec for NMatrix::IO::Matlab.
