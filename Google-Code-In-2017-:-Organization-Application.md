@@ -43,7 +43,7 @@ A: Our plan has always been to ensure that we have more than one mentor lined up
 
 Q: How do you plan to deal with unresponsive mentors?
 
-A: (Max 500 characters)
+A: With our experience in the latest edition of Google Summer of Code, we think that our mentors are generally quite dedicated in playing their role as a mentor, by responding as quickly as possible. If at all, any mentor is repeatedly unresponsive, we will either remove tasks for their projects partially / entirely, or — if possible — have existing mentors / admins provide supplemental mentorship.
 
 ### Example Tasks
 
