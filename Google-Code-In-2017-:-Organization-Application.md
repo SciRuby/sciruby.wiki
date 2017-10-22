@@ -15,7 +15,12 @@ We perceive Google Code-in as a medium through which the student contributors ca
 
 Q: How has your organization prepared for Google Code-in 2017?
 
-A: (Max 500 characters)
+A: Our organization has been preparing for Google Code-in 2017 for over a month, trying to assess various aspects of our participation, such as:
+
+- How many mentors will be able to dedicate their time for mentoring students during Google Code-in?
+- What projects would they like to mentor?
+- List down some of the bite-sized tasks for students, at [this page](https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2017-:-Tasks)
+- Are there are at least 2 mentors for as many projects as possible?
 
 ### Prior Experience
 
