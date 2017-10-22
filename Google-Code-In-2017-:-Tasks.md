@@ -81,6 +81,7 @@ Mentors : [Arafat Khan](https://github.com/arafatk), [Sameer Deshmukh](https://g
 2. [Issue #595](https://github.com/SciRuby/nmatrix/issues/595) : Update to new TypedData system.
 3. [Issue #593](https://github.com/SciRuby/nmatrix/issues/593) : Work on failing tests for NMatrix-JRuby 
 4. [Issue #526](https://github.com/SciRuby/nmatrix/issues/526) : Add 100 exercises for NMatrix
+5. [Issue #527](https://github.com/SciRuby/nmatrix/issues/527) : Merging Tutorials in the wiki
 
 Find more issues at [issue-tracker](https://github.com/sciruby/nmatrix/issues)
 
