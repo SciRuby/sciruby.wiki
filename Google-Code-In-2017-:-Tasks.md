@@ -61,12 +61,12 @@ Repository link : https://github.com/sciruby/daru-view
 Mentors : [Sameer Deshmukh](https://github.com/v0dro), [Victor Shepelev](https://github.com/zverok), [Lokesh Sharma](https://github.com/lokeshh), [Athitya Kumar](https://github.com/athityakumar), [Shekhar Prasad Rajak](https://github.com/Shekharrajak/)
 
 
-1. Clean up and improve the code quality. Try to Remove the disabled rubocop in the code.
-2. Add more testcases for Google charts, HighCharts, Nyaplot, data-tables and improve the coverage report.
-3. Improve documentation and add examples to demonstrate the feature.
+1. Clean up and improve the code quality. Try to Remove the disabled rubocop in the code. (1 Task per file)
+2. Add more test-cases for Google charts, HighCharts, Nyaplot, data-tables and improve the coverage report.
+3. Improve documentation and add examples to demonstrate the feature. (1 Task per file)
 4. Improve IRuby notebook examples present in specs/dummy_iruby folder.
-5. Add more examples in [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view) for different Ruby web app 
-frameworks.
+6. Add support for rubocop-rspec in the tests. (1 Task per file)
+5. Add more examples in [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view) for different Ruby web app frameworks.
 6. Add Hanami web app and demonstrate the features of daru-view (similar to the rails, sinatra, nanoc) in [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view) repo.  
  
 Find more issues at [issue-tracker](https://github.com/sciruby/daru-view/issues)
@@ -77,8 +77,8 @@ Repository link : https://github.com/SciRuby/nmatrix
 
 Mentors : [Arafat Khan](https://github.com/arafatk), [Sameer Deshmukh](https://github.com/v0dro)
 
-1. [Issue #588](https://github.com/SciRuby/nmatrix/issues/588) Add specs for spec for NMatrix::IO::Matlab.
-2. [Issue #595](https://github.com/SciRuby/nmatrix/issues/595) Update to new TypedData system
+1. [Issue #588](https://github.com/SciRuby/nmatrix/issues/588) : Add specs for `NMatrix::IO::Matlab`.
+2. [Issue #595](https://github.com/SciRuby/nmatrix/issues/595) : Update to new TypedData system.
 
 Find more issues at [issue-tracker](https://github.com/sciruby/nmatrix/issues)
 
@@ -87,9 +87,9 @@ Find more issues at [issue-tracker](https://github.com/sciruby/nmatrix/issues)
 Repository link : https://github.com/somaticio/tensorflow.rb           
 Mentors : [Arafat Khan](https://github.com/arafatk)
 
-1. [Issue #102](https://github.com/somaticio/tensorflow.rb/issues/102) Resolve Installation issues across Multiple platforms and release docker containers.     
-2. [Issue #92](https://github.com/somaticio/tensorflow.rb/issues/92) Check for all potential memory leaks in C and Ruby code.   
-3. [Issue #82](https://github.com/somaticio/tensorflow.rb/issues/88) Resolve issues with Strings and add support for multi dimensional string tensors. 
-4. [Issue #68](https://github.com/somaticio/tensorflow.rb/issues/68) Create a basic usage tutorial in Ruby with multiple examples and using other sciruby libraries too for visualisation, plotting etc. 
+1. [Issue #102](https://github.com/somaticio/tensorflow.rb/issues/102) : Resolve Installation issues across Multiple platforms and release docker containers.
+2. [Issue #92](https://github.com/somaticio/tensorflow.rb/issues/92) : Check for all potential memory leaks in C and Ruby code. (1 Task for each leak found)
+3. [Issue #82](https://github.com/somaticio/tensorflow.rb/issues/88) : Resolve issues with Strings and add support for multi dimensional string tensors. 
+4. [Issue #68](https://github.com/somaticio/tensorflow.rb/issues/68) : Create a basic usage tutorial in Ruby with multiple examples and using other ScirRuby libraries too for visualization, plotting etc.
 
 Find more issues at [issue tracker](https://github.com/somaticio/tensorflow.rb/issues)
