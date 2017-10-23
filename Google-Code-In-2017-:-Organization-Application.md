@@ -7,20 +7,19 @@
 
 ### General Information
 
-Q: Why does your organization want to participate in Google Code-in 2017?
+Q: Why does your organization want to participate in Google Code-in 2017? (500 char)
 
-A: Our organization consists mostly of working scientists and engineers, who — as with nearly anyone who contributes to open source software — are often more focused on their own research projects' short-term needs than on contributing to scientific computing infrastructure. Scientists tend to write one-off code for their research — code which will never, or can never, be used for any other project. SciRuby's existence facilitates contributions to the common infrastructure by those who have the interest; as with any community, it creates opportunities for collaborations.
+A: Our organization consists mostly of working scientists and engineers, who are often more focused on their own research projects' short-term needs than on contributing to scientific computing infrastructure. SciRuby's existence facilitates contributions to the common infrastructure and creates opportunities for collaborations.
 
-We perceive Google Code-in as a medium through which the student contributors can be made aware of the existing SciRuby projects, while also familiarizing them with the workflow of open-source projects and best-practices. By seeking out "sometimes" contributors and convincing them to commit to mentoring, we transform our sometimes contributors into regular contributors. Most mentors and students stick around between programs. Interestingly, many of our potential mentors this year, including the admin, have been GSOC students with SciRuby previously.
+We perceive Google Code-in as a medium through which students can be made aware of existing SciRuby projects, and to familiarize them with  FOSS project best-practices.
 
-Q: How has your organization prepared for Google Code-in 2017?
+Q: How has your organization prepared for Google Code-in 2017? (500 char)
 
-A: Our organization has been preparing for Google Code-in 2017 for over a month, trying to assess various aspects of our participation, such as:
+A: Our organization has been preparing for Google Code-in 2017 for over a month, trying to assess various aspects of our application, such as:
 
-- How many mentors will be able to dedicate their time for mentoring students during Google Code-in?
-- What projects would they like to mentor?
+- Finding dedicated mentors (at least 2 per project) who can dedicate time to communicate with mostly young and energetic programmers with (possibly) less experience.
+- Finding projects which would be ideal for Code-in.
 - List down some of the bite-sized tasks for students, at [this page](https://github.com/SciRuby/sciruby/wiki/Google-Code-In-2017-:-Tasks)
-- Are there are at least 2 mentors for as many projects as possible?
 
 ### Prior Experience
 
@@ -40,7 +39,7 @@ A:
 
 Q: How many mentors have committed to participate?
 
-A: 4-8
+A: 1-5
 
 Q: How do you plan to deal with any holidays or vacations mentors may have planned during the contest period?
 
