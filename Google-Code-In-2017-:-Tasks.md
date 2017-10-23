@@ -84,15 +84,3 @@ Mentors : [Arafat Khan](https://github.com/arafatk), [Sameer Deshmukh](https://g
 5. [Issue #527](https://github.com/SciRuby/nmatrix/issues/527) : Merging Tutorials in the wiki
 
 Find more issues at [issue-tracker](https://github.com/sciruby/nmatrix/issues)
-
-### tensorflow.rb
-
-Repository link : https://github.com/somaticio/tensorflow.rb           
-Mentors : [Arafat Khan](https://github.com/arafatk)
-
-1. [Issue #102](https://github.com/somaticio/tensorflow.rb/issues/102) : Resolve Installation issues across Multiple platforms and release docker containers.
-2. [Issue #92](https://github.com/somaticio/tensorflow.rb/issues/92) : Check for all potential memory leaks in C and Ruby code. (1 Task for each leak found)
-3. [Issue #82](https://github.com/somaticio/tensorflow.rb/issues/88) : Resolve issues with Strings and add support for multi dimensional string tensors. 
-4. [Issue #68](https://github.com/somaticio/tensorflow.rb/issues/68) : Create a basic usage tutorial in Ruby with multiple examples and using other ScirRuby libraries too for visualization, plotting etc.
-
-Find more issues at [issue tracker](https://github.com/somaticio/tensorflow.rb/issues)
