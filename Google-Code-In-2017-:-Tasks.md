@@ -61,12 +61,18 @@ Repository link : https://github.com/sciruby/daru-view
 Mentors : [Sameer Deshmukh](https://github.com/v0dro), [Victor Shepelev](https://github.com/zverok), [Lokesh Sharma](https://github.com/lokeshh), [Athitya Kumar](https://github.com/athityakumar), [Shekhar Prasad Rajak](https://github.com/Shekharrajak/)
 
 
-1. Clean up and improve the code quality. Try to Remove the disabled rubocop in the code. (1 Task per file)
-2. Add more test-cases for Google charts, HighCharts, Nyaplot, data-tables and improve the coverage report.
+1. [Issue #66](https://github.com/SciRuby/daru-view/issues/66) Improve the code quality. Try to Remove the disabled `rubocop` in the code. (1 Task per file)
+
+2. [Issue #67](https://github.com/SciRuby/daru-view/issues/67) Improve the coverage report.
+
 3. Improve documentation and add examples to demonstrate the feature. (1 Task per file)
+
 4. Improve IRuby notebook examples present in specs/dummy_iruby folder.
+
 6. Add support for rubocop-rspec in the tests. (1 Task per file)
+
 5. Add more examples in [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view) for different Ruby web app frameworks.
+
 6. Add Hanami web app and demonstrate the features of daru-view (similar to the rails, sinatra, nanoc) in [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view) repo.  
  
 Find more issues at [issue-tracker](https://github.com/sciruby/daru-view/issues)
