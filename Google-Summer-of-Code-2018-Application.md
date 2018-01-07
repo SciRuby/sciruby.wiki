@@ -56,6 +56,12 @@ https://github.com/SciRuby
 * 2016: (4/4) Prasun Anand, Gaurav Tamba, Lokesh Sharma, Rajith Vidanaarachchi
 * 2017: (3/3) Prasun Anand, Atithya Kumar, Shekhar Prasad Rajak
 
+### Anything else we should know (optional)? (500 chars)
+
+We support diversity. We filter applicants by asking a specific "bonus" question (<TODO: fill this up>). If applicants make a joke, we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. Students who might create a hostile environment for others are rejected.
+
+We believe our low failure rate derives from our application and mentoring systems. With only one exception (involving extenuating circumstances), every student has achieved their major goals.
+
 # Organization Details
 
 ### Website URL
@@ -64,8 +70,17 @@ https://github.com/SciRuby
 ### Primary Open Source License
 ### Organization Category
 ### Technology Tags
+
+ruby, c, c++, cuda.
+
 ### Topic Tags
+
+visulization, artificial intelligence, parallel algorithms, data science, compilers
+
 ### Ideas List
+
+https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2018-Ideas
+
 ### Short Description (180 char)
 
 SciRuby's purpose is providing science, numerical, and visualization infrastructure for the Ruby Programming Language. We develop and maintain several libraries for this purpose.
@@ -81,5 +96,8 @@ Working on SciRuby is a chance to get involved at the ground floor on a project 
 Since we are first and foremost a science-related project, we expect successful student projects to lead to publications. Better yet, students might get to see their code go into orbit, or used to save lives in biomedical research.
 
 ### Application Instructions
+
+https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2018-Student-Application
+
 ### Proposal Tags
 ### Chat, Mailing List, or Email 
