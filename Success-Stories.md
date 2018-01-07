@@ -1,0 +1,1 @@
+SciRuby is not only an organization for collaborating on open source software, it is also a place for mentoring and nurturing talent. In this page you can find various success stories of our contributors and GSOC students who have made a name for themselves after having worked with SciRuby collaborators.
