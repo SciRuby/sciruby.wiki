@@ -11,3 +11,5 @@ Potential students who want to apply to SciRuby for GSOC 2018 can go through the
 # GSOC 2016
 
 # GSOC 2017
+
+* [Shekhar Prasad Rajak](https://github.com/Shekharrajak) : [Blog post about Application](http://shekharrajak.github.io/blog/GSoC-2017/GSoC-Project),[Submitted Proposal](https://docs.google.com/document/d/1IfuciZFVBObzRy1t7hpNyXl8Cs4brwlRKYOo4g8AhX4/edit?usp=sharing), [Revised Proposal](https://docs.google.com/document/d/1Y6UwpiDJXcRfgUbmpZM6Qs9cl2TmtCmbh_C_VwtRYiM/edit?usp=sharing).
