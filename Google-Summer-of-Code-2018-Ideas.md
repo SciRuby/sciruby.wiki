@@ -41,7 +41,26 @@ Guidelines for mentors to submit projects:
 
 # Project Ideas
 
-## Rubex projects
+## Visualization projects
+
+### Ruby Matplotlib
+
+There exist several plotting libraries for Ruby, but none of them is as readily usable as either Matlab's plotting system or the Matlab-inspired Python Matplotlib. This lack of a matlab/matplotlib-compatible Ruby plotting library is Ruby's single biggest obstacle as a scientific library.
+
+This project is longer term than just one GSOC, but the Ruby Science Foundation is prepared to allocate funds to provide an ongoing grant for development of such a library.
+
+Several approaches have been discussed:
+1. **Provide a Ruby API for the C code in Python matplotlib.** This approach has been considered in the past, but is almost certainly infeasible, as matplotlib is extremely tightly coupled with Python.
+2. **Provide a Ruby-to-Python bridge to expose Python matplotlib in Ruby.** The largest problem with this strategy is the challenge of debugging across three languages. Suppose a plot call doesn't work; is the problem with the underlying C code, the Python code which accesses the C code, or the Ruby&ndash;Python interface?
+3. **Rewrite matplotlib in a language-independent form and expose it to Ruby.** This is an enormous task, but a key advantage is the language independence; other languages' communities could provide APIs as well, and thus provide some of the locomotive force for development of such a language-independent tool. This would likely need to be attempted in C++ rather than C (due to ready availability of data structures). It is an enormous task.
+4. **Write a Ruby matplotlib from scratch.** This approach should be significantly easier than the language-independent matplotlib, but may not have as broad of appeal. It allows you to use Ruby's native data structures (or possibly NMatrix) for storage, thus relying on underlying C (and/or Java code) so you have less rewriting to do.
+5. **Other?** Perhaps you can think of something we've missed. Remember that GSOC with SciRuby is about researching and presenting the best solution, and then following through on it; and collaboration with others.
+- Mentors: John Woods (@mohawkjohn) for approach 3, 4, or 5.
+- Recommended skills: C/C++
+- This project may be able to accommodate multiple students with proven teamwork skills.
+
+## Numerical projects
+
 ### Native CUDA kernels with Rubex and RbCUDA
 
 Similar to native CUDA kernel support in [Julia](https://devblogs.nvidia.com/parallelforall/gpu-computing-julia-programming-language/), we should have support in Ruby.
@@ -77,13 +96,13 @@ c = d_c.to_cpu_array
  - Mentor: Sameer Deshmukh @v0dro, Prasun Anand @prasunanand
  - Difficulty: Moderate.
 
-## NMatrix projects
+### NMatrix projects
 
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
 
 NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
 
-### Speed up element-wise operations in NMatrix
+#### Speed up element-wise operations in NMatrix
 
 - Mentors: John Woods (@mohawkjohn) , Prasun Anand(@prasunanand)
 - Per [this discussion](https://groups.google.com/forum/#!searchin/sciruby-dev/nmatrix$20element-wise%7Csort:relevance/sciruby-dev/fyBg5F5tIJ4/YMMOkCMnFQAJ), constraints of the Ruby language currently slow down element-wise addition and subtraction for NMatrix objects. There are possibly some work-arounds, described in that email thread. A successful proposal would involve some preliminary research and design work on how to speed up element-wise operations.
