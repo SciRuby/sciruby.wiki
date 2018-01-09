@@ -73,8 +73,20 @@ d_c = GPU_Array.new(d_a)
 kernel_vadd(d_a, d_b, d_c) with cuda(1,len)
 c = d_c.to_cpu_array
 ```
-Skills: C/C++, CUDA, Ruby, Ruby C API, parallel programming, familiarity with design of compilers.
-Mentor: @v0dro
-Difficulty: Moderate.
+ - Skills: C/C++, CUDA, Ruby, Ruby C API, parallel programming, familiarity with design of compilers.
+ - Mentor: Sameer Deshmukh @v0dro, Prasun Anand @prasunanand
+ - Difficulty: Moderate.
 
-## Artificial Intelligence Projects
+## NMatrix projects
+
+NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
+
+NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
+
+### Speed up element-wise operations in NMatrix
+
+- Mentors: John Woods (@mohawkjohn) , Prasun Anand(@prasunanand)
+- Per [this discussion](https://groups.google.com/forum/#!searchin/sciruby-dev/nmatrix$20element-wise%7Csort:relevance/sciruby-dev/fyBg5F5tIJ4/YMMOkCMnFQAJ), constraints of the Ruby language currently slow down element-wise addition and subtraction for NMatrix objects. There are possibly some work-arounds, described in that email thread. A successful proposal would involve some preliminary research and design work on how to speed up element-wise operations.
+- Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
+
+
