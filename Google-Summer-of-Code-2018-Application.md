@@ -24,9 +24,9 @@ Another problem is with students who incorrectly say they don't have other commi
 
 ### How will you get your students involved in your community during GSoC? (1000 char)
 
-Google Group and IRC participation and blogging are mandatory for students and mentors. We require that all students submit pull requests (including code, documentation is a bonus), and find that this mandate ensures applicants are fully engaged. We provide many simple issues (https://goo.gl/PkI5eZ) in our trackers, which students may use as starting points. Greater consideration is given to students who participate consistently for months over those who show up closer to the application period, but our primary goal is to gauge whether students can sit and crank out code. Regular blogging is also a requirement.
+Google Group and IRC participation and blogging are mandatory for students and mentors. We require that all students submit pull requests (including code, documentation is a bonus), and find that this mandate ensures applicants are fully engaged. We provide many simple issues (https://goo.gl/PkI5eZ) in our trackers, which students may use as starting points. Greater consideration is given to students who participate consistently for months over those who show up closer to the application period, but our primary goal is to gauge whether students can sit and crank out code. Regular blogging is also required.
 
-We encourage Google Group discussions rather than emailing mentors privately. The goal is to eliminate appearances of favoritism and allow students to collaborate on proposals. Accepted students have often gotten some great ideas from discussions with other applicants (https://goo.gl/CTpKRP). Those unwilling to collaborate are generally seen as a poor fit for our community.
+We encourage Google Group discussions rather than private emails. The goal is to eliminate appearances of favoritism and allow students to collaborate on proposals. Accepted students have often gotten some great ideas from discussions with other applicants (https://goo.gl/CTpKRP, https://goo.gl/7CJPZv). Those unwilling to collaborate are generally seen as unfit for our community.
 
 ### How will you keep students involved with your community after GSoC? (1000 chars)
 
@@ -58,14 +58,20 @@ https://github.com/SciRuby
 
 ### Anything else we should know (optional)? (500 chars)
 
-We support diversity. We filter applicants by asking a specific "bonus" question (<TODO: fill this up>). If applicants make a joke, we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. Students who might create a hostile environment for others are rejected.
+We support diversity. We filter applicants by asking a specific "bonus" question (https://goo.gl/UkLzHv). If applicants make a joke, we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. Students who might create a hostile environment for others are rejected.
 
 We believe our low failure rate derives from our application and mentoring systems. With only one exception (involving extenuating circumstances), every student has achieved their major goals.
 
 # Organization Details
 
 ### Website URL
+
+http://sciruby.com/
+
 ### Tagline
+
+Tools for Scientific Computing in Ruby
+
 ### Logo
 ### Primary Open Source License
 ### Organization Category
@@ -75,7 +81,7 @@ ruby, c, c++, cuda.
 
 ### Topic Tags
 
-visulization, artificial intelligence, parallel algorithms, data science, compilers
+visualization, artificial intelligence, parallel algorithms, data science, compilers
 
 ### Ideas List
 
