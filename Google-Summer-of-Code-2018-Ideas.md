@@ -111,7 +111,8 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 ## Daru and general Ruby projects
 
 * Mentors: Victor Shepelev (@zverok);
-* Recommended skills: some (may be very small) experience with Ruby/Rails ecosystem, understanding or readyness to understand what other (non-scientific) Rubyists love and want
+* Co-mentors: Athitya Kumar (@athityakumar);
+* Recommended skills: some (may be very small) experience with Ruby/Rails ecosystem, understanding or readiness to understand what other (non-scientific) Rubyists love and want
 
 ### Business Intelligence with daru
 
@@ -137,3 +138,37 @@ The project in this area should go as a library, which:
 * can load data from specified format (say, Rails logs);
 * has a set of easy-to-use, already set up visualisation and grouping/analysing routines, producing useful and understandable results;
 * includes set of demos, including stand-alone scripts, integrateable into web-framework dashboards and IRuby notebooks, showcasing the usage and utility of the library.
+
+## NetworkX.rb
+
+* Mentors: Sameer Deshmukh (@v0dro), Athitya Kumar (@athityakumar);
+* Recommended skills: Some experience with Python and/or Ruby, a basic understanding of graphs, and familiarity with the networkx library.
+
+A network analysis and graph library for Ruby, based on the NetworkX library of Python. It is intended to handle various use-cases of the Graph Data Structure. The different types of classes to be implemented are,
+
+* `Graph` (or, undirected graph)
+* `DiGraph` (or, directed graph)
+* `MultiGraph`
+* `MultiDiGraph`
+* Weights and other parameters of an edge are supposed to be specified as keyword arguments.
+
+Each of these graph classes has
+* enumeration facility to do something like `graph.each_node { |n| puts n }
+* set of manipulation functions such as `add_edge`, `add_node`, etc.
+* set of algorithms like BFS, DFS, etc.
+* set of analysis functions such as `cardinality`, `diameter`, etc.
+* set of IO methods (establish a bridge between NetworkX graphs and Daru DataFrames, and then use daru-io?)
+* set of plotting methods and View Helpers for usage in web applications (similar to daru-view)
+
+The approach currently being considered for all graph classes is the nested `Hash` data structure. However, if you feel there's a better way to handle the data, feel free to suggest it here and/or in [this mailing thread](https://groups.google.com/forum/#!topic/sciruby-dev/_BxqpuhB5wc). The nested `Hash` used internally, looks like the below -
+
+```ruby
+graph_hash
+#-> {node_1: {node_2: {weight: 5}}, node_2: {node_1: {weight: 3}}}
+
+graph_hash[:node_1]
+#=> {node_2: {weight: 5}}
+
+graph_hash[:node_1][:node_2]
+#=> {weight: 5}
+```
