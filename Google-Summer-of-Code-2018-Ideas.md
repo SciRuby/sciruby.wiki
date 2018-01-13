@@ -108,4 +108,32 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - Per [this discussion](https://groups.google.com/forum/#!searchin/sciruby-dev/nmatrix$20element-wise%7Csort:relevance/sciruby-dev/fyBg5F5tIJ4/YMMOkCMnFQAJ), constraints of the Ruby language currently slow down element-wise addition and subtraction for NMatrix objects. There are possibly some work-arounds, described in that email thread. A successful proposal would involve some preliminary research and design work on how to speed up element-wise operations.
 - Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
 
+## Daru and general Ruby projects
 
+* Mentors: Victor Shepelev (@zverok);
+* Recommended skills: some (may be very small) experience with Ruby/Rails ecosystem, understanding or readyness to understand what other (non-scientific) Rubyists love and want
+
+### Business Intelligence with daru
+
+Come up with your own ideas for [Business intelligence](https://en.wikipedia.org/wiki/Business_intelligence_software) applications with daru. It can be especially suitable for those [types](https://en.wikipedia.org/wiki/Business_intelligence_software#Types) of software:
+
+* **Reporting and querying software.** Think library with daru inside and business-ready DSL outside, like "fetch something from DB and prepare several reports and export this to spreadsheet".
+* **Digital dashboards** (represent _some_ data with _lot_ of ways, tables, visualisations and so on)
+* **Data cleansing** (see below as a separate point)
+
+### Data cleaning library
+
+Data pre-/post-processor for daru, akin to [janitor](https://github.com/sfirke/janitor) R toolset: finding and dropping problematic rows and columns, getting rid of outliers, recoding wrong column types and so on and so force.
+
+### Ruby/Rails data analysis tools
+
+In order to be closer to "general" Ruby developers, we could work on daru-based load-analyse-process-visualise data tools for such kinds of information as:
+* Rails logs;
+* [ruby-prof](https://github.com/ruby-prof/ruby-prof) and other measuring tools output;
+* ...
+
+The project in this area should go as a library, which:
+* uses daru, daru-io, daru-view;
+* can load data from specified format (say, Rails logs);
+* has a set of easy-to-use, already set up visualisation and grouping/analysing routines, producing useful and understandable results;
+* includes set of demos, including stand-alone scripts, integrateable into web-framework dashboards and IRuby notebooks, showcasing the usage and utility of the library.
