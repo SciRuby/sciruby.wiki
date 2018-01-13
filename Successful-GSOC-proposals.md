@@ -11,6 +11,6 @@ Potential students who want to apply to SciRuby for GSOC 2018 can go through the
 # GSOC 2016
 
 # GSOC 2017
-
+* @prasunanand - [Creating the fastest math libraries for Ruby by using the GPU through OpenCL and ArrayFire.](https://github.com/prasunanand/resume/wiki/GSoC-2017-proposal)
 * [Shekhar Prasad Rajak](https://github.com/Shekharrajak) : [Blog post about Application](http://shekharrajak.github.io/blog/GSoC-2017/GSoC-Project),[Submitted Proposal](https://docs.google.com/document/d/1IfuciZFVBObzRy1t7hpNyXl8Cs4brwlRKYOo4g8AhX4/edit?usp=sharing), [Revised Proposal](https://docs.google.com/document/d/1Y6UwpiDJXcRfgUbmpZM6Qs9cl2TmtCmbh_C_VwtRYiM/edit?usp=sharing).
 * [Athitya Kumar](https://github.com/athityakumar) : [Blog post about Application](https://athityakumar.github.io/blog/posts/GSoC_2017_-_Acceptance_of_Student_Proposal/index.html),[Submitted Proposal](https://docs.google.com/document/d/1WQMPTQRnZQT_CuOwiYcXY0rKCINiqMcHmP8uTR_Jj10/edit?usp=sharing), [Revised Proposal](https://docs.google.com/document/d/19j4GLO-560kGqjZ2dfz8ZfW5Wsr2lqvHg35CVmbjWU4/edit?usp=sharing), [Final work submission](https://athityakumar.github.io/blog/posts/GSoC_2017_-_Final_Work_Submission/).
