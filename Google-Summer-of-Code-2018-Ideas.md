@@ -153,7 +153,7 @@ A network analysis and graph library for Ruby, based on the NetworkX library of 
 * Weights and other parameters of an edge are supposed to be specified as keyword arguments.
 
 Each of these graph classes has
-* enumeration facility to do something like `graph.each_node { |n| puts n }
+* enumeration facility to do something like `graph.each_node { |n| puts n }`
 * set of manipulation functions such as `add_edge`, `add_node`, etc.
 * set of algorithms like BFS, DFS, etc.
 * set of analysis functions such as `cardinality`, `diameter`, etc.
