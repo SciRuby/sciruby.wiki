@@ -111,7 +111,7 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 ## Daru and general Ruby projects
 
 * Mentors: Victor Shepelev (@zverok);
-* Co-mentors: Athitya Kumar (@athityakumar);
+* Co-mentors: Athitya Kumar (@athityakumar), Shekhar Prasad Rajak (@Shekharrajak);
 * Recommended skills: some (may be very small) experience with Ruby/Rails ecosystem, understanding or readiness to understand what other (non-scientific) Rubyists love and want
 
 ### Business Intelligence with daru
