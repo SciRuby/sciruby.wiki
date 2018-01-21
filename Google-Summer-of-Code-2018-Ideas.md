@@ -141,7 +141,7 @@ The project in this area should go as a library, which:
 
 ## NetworkX.rb
 
-* Mentors: Sameer Deshmukh (@v0dro), Athitya Kumar (@athityakumar);
+* Mentors: Sameer Deshmukh (@v0dro), Athitya Kumar (@athityakumar). Mridul Seth (@MridulS);
 * Recommended skills: Some experience with Python and/or Ruby, a basic understanding of graphs, and familiarity with the networkx library.
 
 A network analysis and graph library for Ruby, based on the NetworkX library of Python. It is intended to handle various use-cases of the Graph Data Structure. The different types of classes to be implemented are,
