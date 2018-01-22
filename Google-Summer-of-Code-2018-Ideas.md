@@ -62,7 +62,7 @@ Several approaches have been discussed:
 
 ### Advance features in [daru-view](https://github.com/SciRuby/daru-view/)
 
-**[Learn basics of daru-view, from here.](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view)**
+**Learn basics of daru-view, from [sciruby/blog](http://sciruby.com/blog/2017/09/01/gsoc-2017-data-visualization-using-daru-view/) or [daru-view/wiki](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view).**
 
 One of the good feature `daru-view` provide is, we can use all the options, that plotting tool already have; by accessing 
 chart/table class using `#chart` or `#table`. But we are using `google_visualr`, `lazy_highcharts` gem to actually access the 
