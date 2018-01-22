@@ -117,6 +117,10 @@ There are many features we can add in [daru-view/DataTables](https://datatables.
 
 to load js files.  Refer [this comment](https://github.com/SciRuby/daru-view/issues/24#issuecomment-319287696).
 
+ - Skills: Basic knowledge of Ruby and Javascript 
+ - Mentor: Victor Shepelev (@zverok), Sameer Deshmukh (@v0dro), Shekhar Prasad Rajak (@Shekharrajak)
+ - Difficulty: Moderate.
+
 ------
 
 ## Numerical projects
