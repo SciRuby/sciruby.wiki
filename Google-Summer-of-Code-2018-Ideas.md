@@ -62,7 +62,7 @@ Several approaches have been discussed:
 
 ### Advance features in [daru-view](https://github.com/SciRuby/daru-view/)
 
-**[Learn basics of daru-view, from here](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view)**
+**[Learn basics of daru-view, from here.](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view)**
 
 One of the good feature `daru-view` provide is, we can use all the options, that plotting tool already have; by accessing 
 chart/table class using `#chart` or `#table`. But we are using `google_visualr`, `lazy_highcharts` gem to actually access the 
@@ -79,7 +79,7 @@ is important for us to extend `google_visualr` gems code in `daru-view`, i.e. ad
 
 #### HighCharts 
 
-* Similarly Highcharts js are updated in official site and more features are being added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (Contributor can come up with more ideas by searching in google chart site) 
+* Similarly Highcharts js are updated in official site and more features are being added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (Contributor can come up with more ideas by searching in highcharts site) 
 
 * Currently `daru-view` is just using Highcharts JS but we can use more features using [HighMap](https://www.highcharts.com/maps/demo) and [HighStock](https://www.highcharts.com/stock/). Implementation of these features in daru/view/adapter/highcharts will be very useful. Also it will be usable offline. (Since in daru-view
 Highcharts adapter can be used fully offline)
@@ -117,7 +117,26 @@ There are many features we can add in [daru-view/DataTables](https://datatables.
 
 to load js files.  Refer [this comment](https://github.com/SciRuby/daru-view/issues/24#issuecomment-319287696).
 
- - Skills: Basic knowledge of Ruby and Javascript 
+
+**Note:**
+
+Contributor may need to understand the codebase of `nyaplot`, `googlevisualr`, `lazy_highcharts`, `daru-data_tables` to extend the feature. May be in near future we will remove these dependent gem(by adding all our required code into daru-view only) and use only daru-view code. 
+
+I am not expecting changes in dependent gems, since our requirement is to make it usable with `daru` gem and in iruby notebook as well as ruby web applications.
+
+* These are good to start with: 
+
+1. [daru-view/issues/67](https://github.com/SciRuby/daru-view/issues/67)
+2. [daru-view/issues/66](https://github.com/SciRuby/daru-view/issues/66)
+3. There are many examples present in GoogleCharts and HighCharts site, that need to be present in spec/dummy_iruby examples. More examples will lead us to know more features and bugs present if any. [Refer](https://github.com/SciRuby/daru-view/issues/72).
+
+#### Questions
+
+* Can we create advance charts [like this](https://www.highcharts.com/blog/snippets/chart-activity-gauges-like-apple-watch/)  by extending the daru-view/highcharts code? (i.e. creating methods. How will the data be send? How those options will be set to modify the charts?)  
+
+* Is it good idea to have some plugin (plugin in the sense, user can add more available adapters for plotting, using some command like `daru-view add_adapter abc_charts`)? Then user will be able to use it. I don't think it is good idea to have many adapters in daru-view itself. It must be easy to extend, when required.
+
+ - Skills: Basic knowledge of Ruby, Javascript and Ruby web application frameworks.
  - Mentor: Victor Shepelev (@zverok), Sameer Deshmukh (@v0dro), Shekhar Prasad Rajak (@Shekharrajak)
  - Difficulty: Moderate.
 
