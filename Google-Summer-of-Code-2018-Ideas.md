@@ -62,15 +62,63 @@ Several approaches have been discussed:
 
 ### Advance features in [daru-view](https://github.com/SciRuby/daru-view/)
 
-**Read about [daru-view here](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view) for beginning**
+**[Learn basics of daru-view, from here](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view)**
 
-One of the good feature `daru-view` provide is, we can use all the function/methods, that plotting tool already have; by accessing 
+One of the good feature `daru-view` provide is, we can use all the options, that plotting tool already have; by accessing 
 chart/table class using `#chart` or `#table`. But we are using `google_visualr`, `lazy_highcharts` gem to actually access the 
-features present in [Google charts JS](https://google-developers.appspot.com/chart/interactive/docs/gallery), [HighCharts](https://www.highcharts.com/demo). These dependent gem are not able to access all the features and also Google chart tool, HighCharts, DataTables are being updated.
+features present in [Google charts JS](https://google-developers.appspot.com/chart/interactive/docs/gallery), [HighCharts](https://www.highcharts.com/demo). These dependent gems are not able to access all the features and also Google chart tool, HighCharts, DataTables are being updated. So we need to update/add methods to use in daru-view.
 
-(TODO)
+#### Google charts tool 
+
+* Since google charts have more features now and developers are keep updating it. It 
+is important for us to extend `google_visualr` gems code in `daru-view`, i.e. adding more methods in `daru/view/adapter/googlecharts` and use the features of the google chart js directly. (Contributor can come up with more ideas by searching in google chart site)
+
+* [DataView](https://developers.google.com/chart/interactive/docs/reference#DataView), [ChartWrapper class](https://developers.google.com/chart/interactive/docs/reference#chartwrapper-class), [ChartEditor class](https://developers.google.com/chart/interactive/docs/reference#charteditor-class); need to be implemented in daru/view/adapter/googlecharts.
+
+* Export the chart in various format: In google chart we can get the image url using `chart.getImageURI()` , then we can download the chart in different format. Refer this [link](https://stackoverflow.com/questions/46417248/how-to-export-google-chart-in-pdf). Means we want to download the chart in various format directly from the code.
+
+#### HighCharts 
+
+* Similarly Highcharts js are updated in official site and more features are being added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (Contributor can come up with more ideas by searching in google chart site) 
+
+* Currently `daru-view` is just using Highcharts JS but we can use more features using [HighMap](https://www.highcharts.com/maps/demo) and [HighStock](https://www.highcharts.com/stock/). Implementation of these features in daru/view/adapter/highcharts will be very useful. Also it will be usable offline. (Since in daru-view
+Highcharts adapter can be used fully offline)
+
+There are many examples present on the Highcharts -> HighStock site and some advance examples in blog as well ([like this](https://www.highcharts.com/blog/post/5-steps-to-create-an-effective-data-visualization/)). Can we do something like [this](https://www.highcharts.com/blog/snippets/synchronisation-of-multiple-charts/) using `daru-view` ?
+
+* Custom styling CSS in HighCharts. [Refer](https://www.highcharts.com/docs/chart-design-and-style/style-by-css).
+
+* We can export the chart in various format (like jpg, png, svg, pdf) when we see it in browser (using iruby notebook or web app, we can see the download button at the right corner if export module is loaded). So there must be an api(like `chart.export_png`, `chart.export_pdf`, `chart.export_svg`, ..)  using which we can directly download the chart from the code.
+
+#### DataTables
+
+`daru-data_tables` is created only to use it in daru-view gem. But `daru-data_tables` gem is not fully completed. Currently it can display table in web applications but not iruby notebook. Refer this [link](https://github.com/Shekharrajak/daru-data_tables/issues/2).
+
+We want to load large set of data piece by piece as I discussed it [here](https://datatables.net/forums/discussion/43379).
+But it is still not implemented.
+
+Refer [this blog post](http://shekharrajak.github.io/blog/GSoC-2017/Coding-Period-Week-7) for more info.
+
+There are many features we can add in [daru-view/DataTables](https://datatables.net/examples/index).Contributor must come up with more ideas.   
+
+#### Updating js files 
+
+* Google chart JS and highcharts js must be updated whenever user want. These dependent js files are updated in the official links. Refer [this issue](https://github.com/SciRuby/daru-view/issues/47).
+
+* To make `daru-view` workable offline, it is loading the JS files in iruby notebook and web application. But when you see the html source code, you see bunch of lines at the source html file because of js. We must have something like this 
+
+```
+//= require daru-view/highcharts/highcharts
+//= require daru-view/highcharts/highcharts-more
+//= require daru-view/highcharts/highstock
+//= require daru-view/googlecharts
+
+```
+
+to load js files.  Refer [this comment](https://github.com/SciRuby/daru-view/issues/24#issuecomment-319287696).
 
 ------
+
 ## Numerical projects
 
 ### Native CUDA kernels with Rubex and RbCUDA
