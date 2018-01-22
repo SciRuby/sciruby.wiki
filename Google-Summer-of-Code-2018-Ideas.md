@@ -60,6 +60,17 @@ Several approaches have been discussed:
 - Recommended skills: C/C++
 - This project may be able to accommodate multiple students with proven teamwork skills.
 
+### Advance features in [daru-view](https://github.com/SciRuby/daru-view/)
+
+**Read about [daru-view here](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view) for beginning**
+
+One of the good feature `daru-view` provide is, we can use all the function/methods, that plotting tool already have; by accessing 
+chart/table class using `#chart` or `#table`. But we are using `google_visualr`, `lazy_highcharts` gem to actually access the 
+features present in [Google charts JS](https://google-developers.appspot.com/chart/interactive/docs/gallery), [HighCharts](https://www.highcharts.com/demo). These dependent gem are not able to access all the features and also Google chart tool, HighCharts, DataTables are being updated.
+
+(TODO)
+
+------
 ## Numerical projects
 
 ### Native CUDA kernels with Rubex and RbCUDA
