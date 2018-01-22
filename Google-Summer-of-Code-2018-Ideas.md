@@ -55,7 +55,7 @@ Several approaches have been discussed:
 3. **Rewrite matplotlib in a language-independent form and expose it to Ruby.** This is an enormous task, but a key advantage is the language independence; other languages' communities could provide APIs as well, and thus provide some of the locomotive force for development of such a language-independent tool. This would likely need to be attempted in C++ rather than C (due to ready availability of data structures). It is an enormous task.
 4. **Write a Ruby matplotlib from scratch.** This approach should be significantly easier than the language-independent matplotlib, but may not have as broad of appeal. It allows you to use Ruby's native data structures (or possibly NMatrix) for storage, thus relying on underlying C (and/or Java code) so you have less rewriting to do.
 5. **Other?** Perhaps you can think of something we've missed. Remember that GSOC with SciRuby is about researching and presenting the best solution, and then following through on it; and collaboration with others.
-- Mentors: John Woods (@mohawkjohn) for approach 3, 4, or 5.
+- Mentors: John Woods (@mohawkjohn) for approach 3, 4, or 5. Co-mentor- Rakhi Sharma (@rakhisharma)
 - Recommended skills: C/C++
 - This project may be able to accommodate multiple students with proven teamwork skills.
 
