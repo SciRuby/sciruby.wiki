@@ -81,7 +81,7 @@ is important for us to extend `google_visualr` gems code in `daru-view`, i.e. ad
 
 * Similarly Highcharts js are updated in official site and more features are being added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (Contributor can come up with more ideas by searching in highcharts site) 
 
-* Currently `daru-view` is just using Highcharts JS but we can use more features using [HighMap](https://www.highcharts.com/maps/demo) and [HighStock](https://www.highcharts.com/stock/). Implementation of these features in daru/view/adapter/highcharts will be very useful. Also it will be usable offline. (Since in daru-view
+* Currently `daru-view` is just using Highcharts JS but we can use more features using [HighMap](https://www.highcharts.com/maps/demo) and [HighStock](https://www.highcharts.com/stock/demo). Implementation of these features in daru/view/adapter/highcharts will be very useful. Also it will be usable offline. (Since in daru-view
 Highcharts adapter can be used fully offline)
 
 There are many examples present on the Highcharts -> HighStock site and some advance examples in blog as well ([like this](https://www.highcharts.com/blog/post/5-steps-to-create-an-effective-data-visualization/)). Can we do something like [this](https://www.highcharts.com/blog/snippets/synchronisation-of-multiple-charts/) using `daru-view` ?
