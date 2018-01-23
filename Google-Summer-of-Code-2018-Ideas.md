@@ -288,6 +288,18 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 
 ------
 
+### Supporting RMagick in NumBuffer
+
+NumBuffer is a library that provides an abstraction layer of numeric arrays on memory.
+It is currently under development to support Numo::NArray and NMatrix.
+In this GSoC project, a student will try to add a support of RMagick in NumBuffer so that we can read an image memory as a numerical array such as Numo::NArray.
+
+- prerequisite: experiences of C/C++ programming, Numo::NArray, NMatrix, numpy, ImageMagick
+- mentor: Kenta Murata (@mrkn)
+- difficulty: middle
+
+------
+
 ## Daru and general Ruby projects
 
 * Mentors: Victor Shepelev (@zverok);
