@@ -194,6 +194,10 @@ And we want to support the following plotting backends:
 - holoviews via pycall
 - etc.
 
+This is the design concept image:
+
+![](https://github.com/red-data-tools/red-visualizer/blob/master/images/design_concept.png)
+
 #### For GSoC 2018
 
 In this GSoC period, we aim to realize basic functionalities of Red Visualizer and to support the following things:
