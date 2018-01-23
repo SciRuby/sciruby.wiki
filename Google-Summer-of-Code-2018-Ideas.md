@@ -60,6 +60,8 @@ Several approaches have been discussed:
 - Recommended skills: C/C++
 - This project may be able to accommodate multiple students with proven teamwork skills.
 
+---
+
 ### Advance features in [daru-view](https://github.com/SciRuby/daru-view/)
 
 **Learn basics of daru-view, from [sciruby/blog](http://sciruby.com/blog/2017/09/01/gsoc-2017-data-visualization-using-daru-view/) or [daru-view/wiki](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view).**
@@ -188,6 +190,8 @@ c = d_c.to_cpu_array
  - Mentor: Sameer Deshmukh @v0dro, Prasun Anand @prasunanand
  - Difficulty: Moderate.
 
+---
+
 ### NMatrix projects
 
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
@@ -199,6 +203,8 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - Mentors: John Woods (@mohawkjohn) , Prasun Anand(@prasunanand)
 - Per [this discussion](https://groups.google.com/forum/#!searchin/sciruby-dev/nmatrix$20element-wise%7Csort:relevance/sciruby-dev/fyBg5F5tIJ4/YMMOkCMnFQAJ), constraints of the Ruby language currently slow down element-wise addition and subtraction for NMatrix objects. There are possibly some work-arounds, described in that email thread. A successful proposal would involve some preliminary research and design work on how to speed up element-wise operations.
 - Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
+
+------
 
 ## Daru and general Ruby projects
 
@@ -230,6 +236,8 @@ The project in this area should go as a library, which:
 * can load data from specified format (say, Rails logs);
 * has a set of easy-to-use, already set up visualisation and grouping/analysing routines, producing useful and understandable results;
 * includes set of demos, including stand-alone scripts, integrateable into web-framework dashboards and IRuby notebooks, showcasing the usage and utility of the library.
+
+-----
 
 ## NetworkX.rb
 
