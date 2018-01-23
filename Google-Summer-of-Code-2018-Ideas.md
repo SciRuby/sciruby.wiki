@@ -297,6 +297,7 @@ In this GSoC project, a student will try to add a support of RMagick in NumBuffe
 - prerequisite: experiences of C/C++ programming, Numo::NArray, NMatrix, numpy, ImageMagick
 - mentor: Kenta Murata (@mrkn)
 - difficulty: middle
+- disclaimer: The mentor is living in JST timezone, so it is better a student also lives in the same timezone.
 
 ------
 
