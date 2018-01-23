@@ -367,3 +367,12 @@ graph_hash[:node_1]
 graph_hash[:node_1][:node_2]
 #=> {weight: 5}
 ```
+
+### CUDA kernel fusion with [Cumo](https://github.com/sonots/cumo)
+
+Similar to CUDA kernel fusion support in [CuPy](https://www.slideshare.net/pfi/automatically-fusing-functions-on-cupy), we want tot support it in Ruby.
+
+CuPy's kernel fusion is still limited to elementwise kernel. We should consider how to support reduction kernel, rather how to fuse with kernels of other libraries such as cuDNN. [CUDA LLVM Compiler](https://developer.nvidia.com/cuda-llvm-compiler) or [NVVM](http://docs.nvidia.com/cuda/nvvm-ir-spec/index.html) are potential choices. You have to investigate how to achieve CUDA kernel fusion.
+
+- Skills: C/C++, CUDA, Ruby, Ruby C API
+- Mentor: Naotoshi Seo @sonots
