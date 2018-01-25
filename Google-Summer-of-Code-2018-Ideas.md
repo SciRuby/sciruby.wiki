@@ -157,15 +157,15 @@ I am not expecting changes in dependent gems, since our requirement is to make i
 
 https://github.com/red-data-tools/red-visualizer
 
-#### About this project
+#### About this project
 
 This new project aims to make a new high level data visualization system that helps Rubyists understand their data well, by letting them work seamlessly with both the data and its visual representation.
 
-With Red Visualizer, instead of building charts using a plotting library directly, you first describe your data for making its visualizable, then you specify additional metadata for realizing the visualization details.
+With Red Visualizer, instead of building charts using a plotting library directly, you first describe your data for making it visualizable, then you specify additional metadata for realizing the visualization details.
 
 The concept of Red Visualizer is borrowed from Python's [HoloViews](http://holoviews.org/) and Julia's [Plots ecosystem](https://juliaplots.github.io/).
 
-The goal of this project is supporting multiple data sources and multiple plot backends.  We want to support the following data sources:
+The goal of this project is supporting multiple data sources and multiple plot backends. We want to support the following data sources:
 
 - Plain collection objects:
   - Array
@@ -189,9 +189,9 @@ The goal of this project is supporting multiple data sources and multiple plot b
 
 And we want to support the following plotting backends:
 
-- Gnuplot (ruby_gnuplot and numo-gnuplot)
-- rbplotly
-- holoviews via pycall
+- Gnuplot ([ruby_gnuplot](https://github.com/rdp/ruby_gnuplot) and [numo-gnuplot](https://github.com/ruby-numo/numo-gnuplot))
+- [rbplotly](https://github.com/ash1day/rbplotly)
+- HoloViews via pycall
 - etc.
 
 This is the design concept image:
@@ -209,12 +209,12 @@ In this GSoC period, we aim to realize basic functionalities of Red Visualizer a
 - pandas (pycall) data source
 - Gnuplot backend
 - rbplotly backend
-- holoviews (pycall) backend
+- HoloViews (pycall) backend
 
 #### GSoC Project information
 
 - Skills:
-  - Some experience with Ruby and Python (and Julia)
+  - Some experiences with Ruby and Python (and Julia)
   - Basic understanding of data visualization
   - Familiarity with the following things
     - Numo-NArray
@@ -231,7 +231,7 @@ In this GSoC period, we aim to realize basic functionalities of Red Visualizer a
 - Co-Mentors:
   - Kouhei Sutou (@kou): CRuby committer, Red Data Tools founder, and Apache Arrow PMC.
 - Disclaimer:
-  - The mentors and the co-mentors are living in JST timezone, so it is better astudent also lives in the same timezone.
+  - The mentors and the co-mentors are living in JST timezone, so it is better a student also lives in the same timezone.
 
 ------
 
