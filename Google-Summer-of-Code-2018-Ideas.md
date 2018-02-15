@@ -237,6 +237,44 @@ In this GSoC period, we aim to realize basic functionalities of Red Visualizer a
 
 ## Numerical projects
 
+### Releasing CRuby GIL with Rubex
+
+The GIL inhibits true multi-threading in Ruby. Rubex can be used as a medium for easily releasing the GIL and creating native threads.
+
+The GIL releasing interface of Rubex will have two ways of interaction:
+* Have a block named `no_gil` that will contain code that should be executed without the GIL.
+* Have C functions that will be tagged with `no_gil` and will run like that when invoked.
+
+The second approach is very simple since it mainly involves making some syntax modifications to the C function. Basically this will involve augmenting the normal `cdef` function defining syntax with a `no_gil` keyword. For example:
+``` ruby
+#@no_gil
+cdef function_without_gil 
+
+end
+```
+
+The first approach is more complex to implement and also easier to use from a user perspective. This will involve using a syntax similar
+to a Ruby block for releasing the GIL. This block will have special evaluation features from the side of the Rubex compiler. Syntactically
+it will look like so:
+``` ruby
+def small_compute
+  int i = 0
+  int j = 0
+  no_gil do 
+    for j < 100
+      j += i
+      i += 1
+    end
+  end
+  
+  return j
+end
+```
+
+The above function will call `rb_thread_call_without_gvl()` from the Ruby C API or other similar functions and execute the contents of the block without the GIL. This functionality will first require the implementation of Ruby blocks, and most notable, closures in Rubex since the block must be able to access the variables of the calling function. It will be possible to call the native C pthreads API using this functioanlity.
+
+Both the above method will NOT allow use of Ruby objects inside the `no_gil` part. It will be an exclusive C zone.
+
 ### Native CUDA kernels with Rubex and RbCUDA
 
 Similar to native CUDA kernel support in [Julia](https://devblogs.nvidia.com/parallelforall/gpu-computing-julia-programming-language/), we should have support in Ruby.
