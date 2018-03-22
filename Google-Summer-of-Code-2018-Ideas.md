@@ -138,6 +138,8 @@ I am not expecting changes in dependent gems, since our requirement is to make i
 
 * Is it good idea to have some plugin (plugin in the sense, user can add more available adapters for plotting, using some command like `daru-view add_adapter abc_charts`)? Then user will be able to use it. I don't think it is good idea to have many adapters in daru-view itself. It must be easy to extend, when required.
 
+In developers point of view, using `rake` task developers must be able to generate template for the new adapter `xyzAdapter` (So the rake task will generate `daru/view/adapters/xyzAdapter.rb` and for helping methods folder will be generated `daru/view/apaters/xyzAdapter`) [gist link ,a template for the xyzAdapter.rb file](https://gist.github.com/Shekharrajak/ffc729a367e5ca7458e0e7416987e438). 
+
 #### Related links
 
 * [daru-view/wiki/ideas](https://github.com/SciRuby/daru-view/wiki/Ideas)
