@@ -1,0 +1,42 @@
+Ideas for Google Summer of Code 2019.
+
+# Contact
+
+Feel free to reach us by joining `#sciruby` on `chat.freenode.net` or via our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/sciruby-dev).
+
+IMPORTANT NOTICE: SciRuby encourages diversity. Scientific progress in general benefits from diversity and software development for science is no exception. We are really happy that the number of people from Asia, Africa and South America applying for GSoC projects is increasing. Our org admin this year is from India, our previous org admin was from Brazil. We have had students from Japan, India, Sri Lanka, Russia, etc. We have women software developers in our programme. We are happy to hear from you all!
+
+# Instructions for students
+
+We strongly recommend that you pick one of the ideas listed below. We value contributions in advance of GSoC, even if they're just little ones. Go pick out something in one of our trackers and work on it, talk to folks on the listserv, and get an idea for what features are needed.
+
+You don't need to know a lot about Ruby to work on a project: depending on how much you already know, it'll be pretty easy to learn enough to be able to contribute. However, you may need some familiarity with scientific computation. If you don't have any, take a look at ["Numerical Recipes in C"](http://www.amazon.com/Numerical-Recipes-Scientific-Computing-Edition/dp/0521431085/ref=sr_1_2?ie=UTF8&qid=1364107894&sr=8-2&keywords=numerical+recipes+in+C), which you'll probably find in your university's library.
+
+In any case, if you feel your skills aren't enough for some project, please ask us on our IRC channel (see contact section above) or our Google Group (see sciruby.com to sign up) and we can help you.
+
+See also:
+- [Previously successful GSOC proposals](https://github.com/SciRuby/sciruby/wiki/Successful-GSOC-proposals).
+- [Application Guidelines for GSOC 2019]().
+
+# Read this before you commit your first patches
+
+Most of the main SciRuby’s landing page on Github holds the stable version of SciRuby gems but developers and contributors should work on the very latest (bleeding edge) repositories in order to make sure that changes can be committed without conflict arising.
+
+Try reading [~~Finding The SciRuby Development Repositories on Github~~](http://thismagpie.com/2014/03/find-sciruby-development-repositories-on-github.html) if you would like a brief introduction on finding the latest development gems to work on from Github. Also go through the [coding guidelines](https://github.com/SciRuby/nmatrix/wiki/General-Coding-Guidelines) before sending your first patch.
+
+# How to submit a patch ("pull request")
+
+Here's a great tutorial: http://www.thinkful.com/learn/github-pull-request-tutorial/
+
+Have a look and feel free to ask if you have any questions.
+
+# Instructions for mentors
+
+Guidelines for mentors to submit projects:
+- Specify the name of your project as a heading.
+- Write a paragraph or two with further details.
+- Write a small 'Skills' section detailing the skills that the student must possess to complete the project.
+- Write down your own GitHub handle and contact details in a 'Mentor Details' section over which the student can contact you.
+- If anyone else wants to co-mentor a project, please specify your details along with the mentor's details.
+
+# Project Ideas
