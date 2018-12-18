@@ -40,3 +40,16 @@ Guidelines for mentors to submit projects:
 - If anyone else wants to co-mentor a project, please specify your details along with the mentor's details.
 
 # Project Ideas
+
+### NMatrix projects
+
+NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
+
+NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several of its linear algebra operations. In some cases, native versions of the functions are implemented, so that the libraries are not required. There are quite a number of areas for growth in terms of the capabilities of NMatrix here.
+
+#### Improving NMatrix
+- NMatrix reloaded is a reimplementation of NMatrix. It is faster than existing NMatrix (See [link](https://groups.google.com/forum/#!topic/sciruby-dev/FBtWvanCdxQ)).
+- The student needs to work on implementing multiple dtypes and stypes in Ruby. Implemeting Yale notation is a priority.
+- Implement indexers for NMatrix.
+- Mentors: Pjotr Prins(@pjotrp)(?) Prasun Anand(@prasunanand)
+- Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
