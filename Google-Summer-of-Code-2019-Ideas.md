@@ -53,3 +53,32 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - Implement indexers for NMatrix.
 - Mentors: Pjotr Prins(@pjotrp)(?) Prasun Anand(@prasunanand)
 - Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
+
+
+### Making daru-view independent
+
+[Daru](https://github.com/SciRuby/daru) (Data Analysis in RUby) is a library for analysis, manipulation and visualization of data. [daru-view](https://github.com/SciRuby/daru-view) is for easy and interactive plotting in web application & IRuby notebook. It can work in frameworks like Rails, Sinatra, Nanoc and hopefully in others too.
+
+It is a plugin gem to Data Analysis in RUby(Daru) for visualisation of data
+
+Currently daru-view have dependencies with lazy_high_charts and googlevisualr, where SciRuby don't have any control. 
+We have solved problems like (mainly):
+
+- daru dataframe or vector compatible plotting gem.
+- a gem that can work smoothly in any Ruby web application framework, IRuby notebook as well as terminal.
+
+So now it is the time to be independent
+
+**Because -**
+ 
+- we don't have much control over these gems and also we will be keep adding new features directly from HighCharts and Google Charts official sites.
+
+- we have extended (overload and override) most of the methods from lazy_high_charts and googlevisualr, to make it compatible for IRuby notebook and all ruby frameworks or to add new chart features already presents in HighCharts and Google Charts.
+
+- daru-view should be able to handle future chart types as well without (or very less) modifying codebase.
+
+You can find more details about in this wiki page - ['Making daru-view independent'](https://github.com/SciRuby/daru-view/wiki/Making-daru-view-gem-independent).Along with this we also want to consider new ideas written in [Idea wiki page](https://github.com/SciRuby/daru-view/wiki/Ideas#new-ideas-to-be-reviewed)
+
+
+- Mentors: Shekhar (@Shekharrajak)
+- Recommended skills: Ruby, Design pattern and design principle
