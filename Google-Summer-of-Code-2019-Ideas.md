@@ -80,5 +80,25 @@ So now it is the time to be independent
 You can find more details about in this wiki page - ['Making daru-view independent'](https://github.com/SciRuby/daru-view/wiki/Making-daru-view-gem-independent).Along with this we also want to consider new ideas written in [Idea wiki page](https://github.com/SciRuby/daru-view/wiki/Ideas#new-ideas-to-be-reviewed)
 
 
-- Mentors: Shekhar (@Shekharrajak)
+- Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro)
 - Recommended skills: Ruby, Design pattern and design principle
+
+### Rubyplot projects
+
+Visualization is one of the single most important things for any non-trivial scientific stack, and Ruby
+is seriously lacking any serious support for a comprehensive plotting solution. [Rubyplot](https://github.com/sciruby/rubyplot) aims to fill that gap.
+
+Rubyplot aims to be the best visualization framework in Ruby for plotting anything, anywhere.
+
+It started off as a GSOC 2018 project and has since undergone a complete rewrite. Visualization is a very
+important focus area for the Ruby community at this point of time, and successful student proposals should
+expect their work to be accepted into major Ruby conferences worldwide (which usually includes free travel ;) ).
+
+Working on this project will mean working closely with both the international and Japanese Ruby communities
+and identifying use cases, usage patterns and how best to reflect them in your work. Expect lots of collaboration
+and networking from this project.
+
+Read up the GETTING STARTED guide in the rubyplot repo to get a brief overview of the current state of the library. Some of the projects listed might not be 3 full months of work so you should think about clubbing
+one or more projects together depending on your speed of work.
+
+Following are GSOC 2019 projects for rubyplot:
