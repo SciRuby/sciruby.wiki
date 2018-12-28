@@ -116,7 +116,7 @@ This project will greatly enhance the plotting interface of Rubyplot and pave th
 * Skills: Ruby, familiarity with visualization.
 * Mentors: @v0dro (Sameer)
 
-##### Add support for subplots and various other kinds of plots
+#### Add support for subplots and various other kinds of plots
 
 Currently the support for various types of plots is very limited. This project will involve two things:
 
