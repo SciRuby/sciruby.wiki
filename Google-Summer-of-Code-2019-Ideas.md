@@ -98,7 +98,33 @@ Working on this project will mean working closely with both the international an
 and identifying use cases, usage patterns and how best to reflect them in your work. Expect lots of collaboration
 and networking from this project.
 
-Read up the GETTING STARTED guide in the rubyplot repo to get a brief overview of the current state of the library. Some of the projects listed might not be 3 full months of work so you should think about clubbing
-one or more projects together depending on your speed of work.
+Read up the README and CONTRIBUTING guides in the rubyplot repo to get a brief overview of the current state of the library. Some of the projects listed might not be 3 full months of work so you should think about clubbing
+one or more projects together.
 
 Following are GSOC 2019 projects for rubyplot:
+
+#### Merge Scatter and Line plots into a single 'plot' interface
+
+In the current state, `Line` and `Scatter` plots exist as two different kinds of plots. However, the crux of plotting both of these is exactly the same, the only difference being that in one kind of plot we have straight lines connected to co-ordinates while in the other the co-ordinates are simply 'decorated'. Thus can be many combinations of these plots, which can be combined together under a single 'plot' interface. This task will involve the following:
+
+* Write a 'plot' function for `Rubyplot::Artist::Axes` that is similar in function to matplotlib's `plot` [function](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.plot.html).
+* Support all the properties of the `plot` function as per matplotlib **using a Ruby-like interface**.
+
+This project will greatly enhance the plotting interface of Rubyplot and pave the way for much greater expansion.
+
+Difficulty: Moderate
+Skills: Ruby, familiarity with visualization.
+Mentors: @v0dro (Sameer)
+
+##### Add support for subplots and various other kinds of plots
+
+Currently the support for various types of plots is very limited. This project will involve two things:
+
+* Adding support for multiple Axes in the same Figure.
+* Adding support for various kinds of plots as listed [here](https://github.com/SciRuby/rubyplot/issues/4).
+
+The above list is not exhaustive. The student should feel free to propose their own plots.
+
+Difficulty: Moderate
+Skills: Ruby, geometry, familiarity with visualization.
+Mentors: @v0dro (Sameer Deshmukh)
