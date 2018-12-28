@@ -112,9 +112,9 @@ In the current state, `Line` and `Scatter` plots exist as two different kinds of
 
 This project will greatly enhance the plotting interface of Rubyplot and pave the way for much greater expansion.
 
-Difficulty: Moderate
-Skills: Ruby, familiarity with visualization.
-Mentors: @v0dro (Sameer)
+* Difficulty: Moderate
+* Skills: Ruby, familiarity with visualization.
+* Mentors: @v0dro (Sameer)
 
 ##### Add support for subplots and various other kinds of plots
 
@@ -125,6 +125,6 @@ Currently the support for various types of plots is very limited. This project w
 
 The above list is not exhaustive. The student should feel free to propose their own plots.
 
-Difficulty: Moderate
-Skills: Ruby, geometry, familiarity with visualization.
-Mentors: @v0dro (Sameer Deshmukh)
+* Difficulty: Moderate
+* Skills: Ruby, geometry, familiarity with visualization.
+* Mentors: @v0dro (Sameer Deshmukh)
