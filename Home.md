@@ -26,6 +26,8 @@ SciRuby is an umbrella for various other projects. Most of the work is done in t
 #### Data Analysis and Manipulation
 
 * [daru](https://github.com/v0dro/daru)
+* [daru-io](https://github.com/v0dro/daru-io)
+* [daru-view](https://github.com/v0dro/daru-view)
 
 #### Miscellaneous Numerical Algorithms
 * [Minimization](https://github.com/sciruby/minimization)
@@ -38,6 +40,7 @@ SciRuby is an umbrella for various other projects. Most of the work is done in t
 * [Plotrb](https://github.com/zuhao/plotrb/)
 * [Gnuplotrb](https://github.com/sciruby/gnuplotrb/)
 * [Nyaplot](https://github.com/domitry/nyaplot)
+* [daru-view](https://github.com/v0dro/daru-view)
 
 ### Miscellaneous
 * Data mining: [Ruby-band](https://github.com/arrigonialberto86/ruby-band)
