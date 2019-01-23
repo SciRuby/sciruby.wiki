@@ -51,7 +51,7 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - NMatrix reloaded is a reimplementation of NMatrix. It is faster than existing NMatrix (See [link](https://groups.google.com/forum/#!topic/sciruby-dev/FBtWvanCdxQ)).
 - The student needs to work on implementing multiple dtypes and stypes in Ruby. Implemeting Yale notation is a priority.
 - Implement indexers for NMatrix.
-- Mentors: Pjotr Prins(@pjotrp)(?) Prasun Anand(@prasunanand)
+- Mentors: Pjotr Prins(@pjotrp)(?) Prasun Anand(@prasunanand) , , Co-mentor - Shekhar (@Shekharrajak)
 - Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
 
 
@@ -127,4 +127,4 @@ The above list is not exhaustive. The student should feel free to propose their 
 
 * Difficulty: Moderate
 * Skills: Ruby, geometry, familiarity with visualization.
-* Mentors: @v0dro (Sameer Deshmukh)
+* Mentors: @v0dro (Sameer Deshmukh), Co-mentor - (Shekhar @Shekharrajak)
