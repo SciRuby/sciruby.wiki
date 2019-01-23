@@ -141,3 +141,40 @@ The above list is not exhaustive. The student should feel free to propose their 
 * Difficulty: Moderate
 * Skills: Ruby, geometry, familiarity with visualization.
 * Mentors: @v0dro (Sameer Deshmukh), Co-mentor - (Shekhar @Shekharrajak)
+
+### Speed up Daru
+
+[daru](https://github.com/SciRuby/daru) (Data Analysis in RUby) is a library for storage, analysis, manipulation and visualization of data in Ruby. Th has various features like : 
+
+* Flexible and intuitive API for manipulation and analysis of data.
+* Easy plotting, statistics and arithmetic.
+* Easy splitting, aggregation and grouping of data.
+* Quickly reducing data with pivot tables for quick data summary.
+and so on.
+
+You can find most of the examples in [here](https://github.com/sciruby/daru#notebooks)
+
+While it has many methods for data wrangling, it is slow for a lot of use cases (check out [these benchmarks](https://github.com/SciRuby/daru/tree/master/benchmarks)). This task will involve figuring out the slow areas of daru and porting them to [Rubex](https://github.com/v0dro/rubex), which is a language for writing C extensions for Ruby or using _simple_ Ruby C extension.
+
+Student need to benchmark various daru methods and prove that porting them to Rubex will significantly impact performance.
+
+**Related links**
+
+* [SciRuby mailing list discussion](https://groups.google.com/forum/#!topic/sciruby-dev/Z1gH02GWkRQ)
+* [Benchmark comparison](https://github.com/SciRuby/daru/wiki/Benchmark-comparison-daru-vs-pandas-&-numpy)
+
+**More about daru**
+
+* [GSoC 2015](http://sciruby.com/blog/2015/08/16/summary-of-work-on-daru-this-summer-for-gsoc-2015/)
+* [GSoC 2016](http://sciruby.com/blog/2016/11/25/gsoc-2016-adding-categorical-data-support/)
+* [GSoC 2017 daru-view](http://sciruby.com/blog/2017/09/01/gsoc-2017-data-visualization-using-daru-view/)
+* [GSoC 2017 daru-io](http://sciruby.com/blog/2017/08/29/gsoc-2017-support-to-import-export-of-more-formats/)
+* [GSoC 2018 Progress Report](https://github.com/SciRuby/daru-view/wiki/GSoC-2018---Progress-Report)
+
+Skills:
+Experience in data analysis | Experience in Ruby and C | General understanding of how compilers work | Understanding of [good benchmarking practices](http://rubykaigi.org/2016/presentations/MattStudies.html)
+
+Difficulty: Advanced
+
+Mentor: @v0dro, Shekhar (@Shekharrajak)
+
