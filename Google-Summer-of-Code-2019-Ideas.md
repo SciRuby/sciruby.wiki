@@ -81,9 +81,20 @@ So now it is the time to be independent
 
 You can find more details about in this wiki page - ['Making daru-view independent'](https://github.com/SciRuby/daru-view/wiki/Making-daru-view-gem-independent).Along with this we also want to consider new ideas written in [Idea wiki page](https://github.com/SciRuby/daru-view/wiki/Ideas#new-ideas-to-be-reviewed)
 
+#### Related links
 
-- Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro)
-- Recommended skills: Ruby, Design pattern and design principle
+* [daru-view/wiki/ideas](https://github.com/SciRuby/daru-view/wiki/Ideas)
+* [Discussion in sciruby mailing thread ](https://groups.google.com/forum/#!topic/sciruby-dev/yCxtSt_dZxM)
+* [Shekhar's blog post: GSoC 2017](http://shekharrajak.github.io/gsoc_2017_posts/)
+* [GSoC 2018 Progress Report](https://github.com/SciRuby/daru-view/wiki/GSoC-2018---Progress-Report)
+* [GSoC 2018 discussion](https://discourse.ruby-data.org/t/gsoc-2108-project-advance-features-in-daru-view-discussion/43/50)
+
+#### About project
+
+ - Skills: Design pattern and design principle, Basic knowledge of Ruby, Javascript and Ruby web application frameworks.
+ - Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro)
+ - Difficulty: Moderate.
+
 
 ### Rubyplot projects
 
