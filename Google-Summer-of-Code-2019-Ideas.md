@@ -57,6 +57,8 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 
 ### Making daru-view independent
 
+**Learn basics of daru-view, from [sciruby/blog](http://sciruby.com/blog/2017/09/01/gsoc-2017-data-visualization-using-daru-view/) or [daru-view/wiki](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view).**
+
 [Daru](https://github.com/SciRuby/daru) (Data Analysis in RUby) is a library for analysis, manipulation and visualization of data. [daru-view](https://github.com/SciRuby/daru-view) is for easy and interactive plotting in web application & IRuby notebook. It can work in frameworks like Rails, Sinatra, Nanoc and hopefully in others too.
 
 It is a plugin gem to Data Analysis in RUby(Daru) for visualisation of data
