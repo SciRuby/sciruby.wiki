@@ -91,7 +91,7 @@ You can find more details about in this wiki page - ['Making daru-view independe
 
 #### About project
 
- - Skills: Design pattern and design principle, Basic knowledge of Ruby, Javascript and Ruby web application frameworks.
+ - Skills: Basic knowledge of Ruby, [Design pattern](https://bogdanvlviv.com/posts/ruby/patterns/design-patterns-in-ruby.html) and Design Principles, Javascript and Ruby web application frameworks.
  - Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro)
  - Difficulty: Moderate.
 
