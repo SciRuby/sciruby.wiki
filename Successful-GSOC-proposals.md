@@ -16,4 +16,4 @@ Potential students who want to apply to SciRuby for GSOC 2019 can go through the
 * [Athitya Kumar](https://github.com/athityakumar) : [Blog post about Application](https://athityakumar.github.io/blog/posts/GSoC_2017_-_Acceptance_of_Student_Proposal/index.html),[Submitted Proposal](https://docs.google.com/document/d/1WQMPTQRnZQT_CuOwiYcXY0rKCINiqMcHmP8uTR_Jj10/edit?usp=sharing), [Revised Proposal](https://docs.google.com/document/d/19j4GLO-560kGqjZ2dfz8ZfW5Wsr2lqvHg35CVmbjWU4/edit?usp=sharing), [Final work submission](https://athityakumar.github.io/blog/posts/GSoC_2017_-_Final_Work_Submission/).
 
 # GSOC 2018
-* @pgtgrly - [RubyPlot - Creating a plotting Library for Ruby](https://github.com/pgtgrly/Cairo_Graph/wiki/Google-Summer-of-Code-2018-Application)
+* @pgtgrly - [RubyPlot - Creating a scientific plotting library for Ruby](https://github.com/pgtgrly/Cairo_Graph/wiki/Google-Summer-of-Code-2018-Application)
