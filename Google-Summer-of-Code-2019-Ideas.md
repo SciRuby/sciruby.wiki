@@ -52,7 +52,7 @@ Guidelines for mentors to submit projects:
 
 <a name="nmatrix-projects"/>
 
-### NMatrix projects
+## NMatrix projects
 
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
 
@@ -67,7 +67,7 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 
 <a name="daru-view"/>
 
-### Making daru-view independent
+## Making daru-view independent
 
 **Learn basics of daru-view, from [sciruby/blog](http://sciruby.com/blog/2017/09/01/gsoc-2017-data-visualization-using-daru-view/) or [daru-view/wiki](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view).**
 
@@ -110,7 +110,7 @@ You can find more details about in this wiki page - ['Making daru-view independe
 
 <a name="rubyplot">
 
-### Rubyplot projects
+## Rubyplot projects
 
 Visualization is one of the single most important things for any non-trivial scientific stack, and Ruby
 is seriously lacking any serious support for a comprehensive plotting solution. [Rubyplot](https://github.com/sciruby/rubyplot) aims to fill that gap.
@@ -155,9 +155,10 @@ The above list is not exhaustive. The student should feel free to propose their 
 * Difficulty: Moderate
 * Skills: Ruby, geometry, familiarity with visualization.
 * Mentors: @v0dro (Sameer Deshmukh), Co-mentor - (Shekhar @Shekharrajak)
+
 <a name="daru">
 
-### Speed up Daru
+## Speed up Daru
 
 [daru](https://github.com/SciRuby/daru) (Data Analysis in RUby) is a library for storage, analysis, manipulation and visualization of data in Ruby. Th has various features like : 
 
@@ -195,7 +196,7 @@ Mentor: @v0dro, Shekhar (@Shekharrajak), Co-mentor: Athitya Kumar (@athityakumar
 
 <a name="ruby-d-binding" >
 
-### Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
+## Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
 
 Usually C-extensions are written for speed. D is a language with C-like syntax that compiles to similar runtime speeds. D is safer than C and provides high-level OOP and FP support to boot. Here we propose to bind Ruby against D extensions. For this we will take some existing D projects, such as [MIR](http://docs.mir.dlang.io/latest/index.html), a high performance math library, and make good use of them in Ruby. For Python automatic wrappers exist and we may need to replicate those for Ruby.
 
