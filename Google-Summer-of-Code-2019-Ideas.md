@@ -47,6 +47,7 @@ Guidelines for mentors to submit projects:
  - [Making daru-view independent](#daru-view)
  - [Rubyplot projects](#rubyplot)
  - [Speed up Daru](#daru)
+ - [Binding SciRuby against D](#ruby-d-binding)
 
 <a name="nmatrix-projects"/>
 
@@ -60,7 +61,7 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - NMatrix reloaded is a reimplementation of NMatrix. It is faster than existing NMatrix (See [link](https://groups.google.com/forum/#!topic/sciruby-dev/FBtWvanCdxQ)).
 - The student needs to work on implementing multiple dtypes and stypes in Ruby. Implemeting Yale notation is a priority.
 - Implement indexers for NMatrix.
-- Mentors: Pjotr Prins(@pjotrp)(?) Prasun Anand(@prasunanand) , , Co-mentor - Shekhar (@Shekharrajak)
+- Mentors: Prasun Anand(@prasunanand) , , Co-mentor - Shekhar (@Shekharrajak)
 - Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
 
 <a name="daru-view"/>
@@ -192,3 +193,15 @@ Difficulty: Advanced
 
 Mentor: @v0dro, Shekhar (@Shekharrajak)
 
+### Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
+
+Usually C-extensions are written for speed. D is a language with C-like syntax that compiles to similar runtime speeds. D is safer than C and provides high-level OOP and FP support to boot. Here we propose to bind Ruby against D extensions. For this we will take some existing D projects, such as [MIR](http://docs.mir.dlang.io/latest/index.html), a high performance math library, and make good use of them in Ruby. For Python automatic wrappers exist and we may need to replicate those for Ruby.
+
+The student will bind a number of pre-agreed functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. Software deployment of mixed languages often proves difficult. For software deployment we will use Bioconda and/or GNU Guix to make sure others can use the setup.
+
+Skills:
+Interest in multi-languages, high performance computing, C, D etc.
+
+Difficulty: Advanced (indeed)
+
+Mentor: @pjotrp, @george-githinji, members of @biod
