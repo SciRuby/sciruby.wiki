@@ -104,7 +104,7 @@ You can find more details about in this wiki page - ['Making daru-view independe
 #### About project
 
  - Skills: Basic knowledge of Ruby, [Design pattern](https://bogdanvlviv.com/posts/ruby/patterns/design-patterns-in-ruby.html) and Design Principles, Javascript and Ruby web application frameworks.
- - Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro)
+ - Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro), Athitya Kumar (@athityakumar)
  - Difficulty: Moderate.
 
 
@@ -155,7 +155,6 @@ The above list is not exhaustive. The student should feel free to propose their 
 * Difficulty: Moderate
 * Skills: Ruby, geometry, familiarity with visualization.
 * Mentors: @v0dro (Sameer Deshmukh), Co-mentor - (Shekhar @Shekharrajak)
-
 <a name="daru">
 
 ### Speed up Daru
@@ -192,7 +191,7 @@ Experience in data analysis | Experience in Ruby and C | General understanding o
 
 Difficulty: Advanced
 
-Mentor: @v0dro, Shekhar (@Shekharrajak)
+Mentor: @v0dro, Shekhar (@Shekharrajak), Co-mentor: Athitya Kumar (@athityakumar)
 
 <a name="ruby-d-binding" >
 ### Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
