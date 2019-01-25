@@ -194,6 +194,7 @@ Difficulty: Advanced
 Mentor: @v0dro, Shekhar (@Shekharrajak), Co-mentor: Athitya Kumar (@athityakumar)
 
 <a name="ruby-d-binding" >
+
 ### Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
 
 Usually C-extensions are written for speed. D is a language with C-like syntax that compiles to similar runtime speeds. D is safer than C and provides high-level OOP and FP support to boot. Here we propose to bind Ruby against D extensions. For this we will take some existing D projects, such as [MIR](http://docs.mir.dlang.io/latest/index.html), a high performance math library, and make good use of them in Ruby. For Python automatic wrappers exist and we may need to replicate those for Ruby.
