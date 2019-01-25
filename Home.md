@@ -42,6 +42,10 @@ SciRuby is an umbrella for various other projects. Most of the work is done in t
 * [Nyaplot](https://github.com/domitry/nyaplot)
 * [daru-view](https://github.com/v0dro/daru-view)
 
+### GPGPU computing
+* [Arrayfire-rb](https://github.com/arrayfire/arrayfire-rb)
+* [RbCUDA](https://github.com/prasunanand/rbcuda)
+
 ### Miscellaneous
 * Data mining: [Ruby-band](https://github.com/arrigonialberto86/ruby-band)
 * Data publishing: [PubliSci](https://github.com/sciruby/publisci)
