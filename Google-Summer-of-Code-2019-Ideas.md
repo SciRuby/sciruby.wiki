@@ -1,5 +1,16 @@
 Ideas for Google Summer of Code 2019.
 
+# Project Ideas
+
+## Table of Contents  
+
+ - [NMatrix projects](#nmatrix-projects)  
+ - [Making daru-view independent](#daru-view)
+ - [Rubyplot projects](#rubyplot)
+ - [Speed up Daru](#daru)
+ - [Binding Ruby against D](#ruby-d-binding)
+
+
 # Contact
 
 Feel free to reach us by joining `#sciruby` on `chat.freenode.net` or via our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/sciruby-dev).
@@ -38,16 +49,6 @@ Guidelines for mentors to submit projects:
 - Write a small 'Skills' section detailing the skills that the student must possess to complete the project.
 - Write down your own GitHub handle and contact details in a 'Mentor Details' section over which the student can contact you.
 - If anyone else wants to co-mentor a project, please specify your details along with the mentor's details.
-
-# Project Ideas
-
-## Table of Contents  
-
- - [NMatrix projects](#nmatrix-projects)  
- - [Making daru-view independent](#daru-view)
- - [Rubyplot projects](#rubyplot)
- - [Speed up Daru](#daru)
- - [Binding SciRuby against D](#ruby-d-binding)
 
 <a name="nmatrix-projects"/>
 
@@ -193,6 +194,7 @@ Difficulty: Advanced
 
 Mentor: @v0dro, Shekhar (@Shekharrajak)
 
+<a name="ruby-d-binding" >
 ### Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
 
 Usually C-extensions are written for speed. D is a language with C-like syntax that compiles to similar runtime speeds. D is safer than C and provides high-level OOP and FP support to boot. Here we propose to bind Ruby against D extensions. For this we will take some existing D projects, such as [MIR](http://docs.mir.dlang.io/latest/index.html), a high performance math library, and make good use of them in Ruby. For Python automatic wrappers exist and we may need to replicate those for Ruby.
