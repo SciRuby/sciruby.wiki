@@ -54,3 +54,44 @@ Yes
 We support diversity. We filter applicants by asking a specific "bonus" question (https://goo.gl/UkLzHv). If applicants make a joke, we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. Students who might create a hostile environment for others are rejected.
 
 We believe our low failure rate derives from our application and mentoring systems. With only one exception (involving extenuating circumstances), every student has achieved their major goals.
+
+# Organization Details
+### Website URL
+http://sciruby.com/
+
+### Tagline
+Tools for Scientific Computing in Ruby
+
+### Logo
+
+### Primary Open Source License
+BSD-3
+
+### Organization Category
+Technology Tags
+ruby, c, c++, cuda.
+
+### Topic Tags
+visualization, artificial intelligence, parallel algorithms, data science, gpu computing, linear algebra
+
+### Ideas List
+https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2019-Ideas
+
+### Short Description (180 char)
+SciRuby's purpose is providing science, numerical, and visualization infrastructure for the Ruby Programming Language. We develop and maintain several libraries for this purpose.
+
+### Long Description (2000 char)
+The SciRuby project is oriented towards providing computational research infrastructure for the Ruby Programming Language. SciRuby consists of a fairly large number of gems, including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, plotrb, Nyaplot, MDArray, Publisci, Ruby-Band, daru, rubex, arrayfire-rb, rbcuda, and NMatrix.
+
+NMatrix has been awarded grants by the Ruby Association in 2012 and 2015, and has a goal of supplying Ruby with a robust, versatile linear algebra library with support for both dense and sparse matrices. Statsample and its related packages aim to provide Ruby with statistical analysis packages, while daru, nyaplot and gnuplotrb take care of data analysis and visualization. Nyaplot was awarded the Ruby Association Grant in 2014, Rubex and tensorflow.rb received it in 2016 and RbCUDA in 2017.
+
+Working on SciRuby is a chance to get involved at the ground floor on a project which is viewed as critical by many Rubyists, including Ruby's creator, Matz. In fact, all the grants issued by the Ruby Association (which is headed by Matz) in 2016 (and most in 2017) have gone to scientific projects.
+
+Since we are first and foremost a science-related project, we expect successful student projects to lead to publications. Better yet, students might get to see their code go into orbit, or used to save lives in biomedical research.
+
+### Application Instructions
+https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2018-Student-Application
+
+### Proposal Tags
+
+### Chat, Mailing List, or Email
