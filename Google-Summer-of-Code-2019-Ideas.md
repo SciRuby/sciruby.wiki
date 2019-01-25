@@ -41,6 +41,15 @@ Guidelines for mentors to submit projects:
 
 # Project Ideas
 
+## Table of Contents  
+
+ - [NMatrix projects](#nmatrix-projects)  
+ - [Making daru-view independent](#daru-view)
+ - [Rubyplot projects](#rubyplot)
+ - [Speed up Daru](#daru)
+
+<a name="nmatrix-projects"/>
+
 ### NMatrix projects
 
 NMatrix is SciRuby's numerical matrix core, implementing dense matrices as well as two types of sparse (linked-list-based and Yale/CSR). NMatrix is a fairly well-established project which has received Summer-of-Code-like grants from both Brighter Planet and the Ruby Association (in other words, from Matz, who created Ruby). Those who contribute to NMatrix will likely eventually become authors of a jointly-published peer-reviewed science article on the library. Additionally, NMatrix is a good place to gain practical C and C++ experience, while also working to improve Ruby.
@@ -54,6 +63,7 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - Mentors: Pjotr Prins(@pjotrp)(?) Prasun Anand(@prasunanand) , , Co-mentor - Shekhar (@Shekharrajak)
 - Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
 
+<a name="daru-view"/>
 
 ### Making daru-view independent
 
@@ -95,6 +105,8 @@ You can find more details about in this wiki page - ['Making daru-view independe
  - Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro)
  - Difficulty: Moderate.
 
+
+<a name="rubyplot">
 
 ### Rubyplot projects
 
@@ -141,6 +153,8 @@ The above list is not exhaustive. The student should feel free to propose their 
 * Difficulty: Moderate
 * Skills: Ruby, geometry, familiarity with visualization.
 * Mentors: @v0dro (Sameer Deshmukh), Co-mentor - (Shekhar @Shekharrajak)
+
+<a name="daru">
 
 ### Speed up Daru
 
