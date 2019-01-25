@@ -1,14 +1,15 @@
 Ideas for Google Summer of Code 2019.
 
-# Project Ideas
-
 ## Table of Contents  
 
- - [NMatrix projects](#nmatrix-projects)  
- - [Making daru-view independent](#daru-view)
- - [Rubyplot projects](#rubyplot)
- - [Speed up Daru](#daru)
- - [Binding Ruby against D](#ruby-d-binding)
+- [Project Ideas](#projects)
+  - [NMatrix projects](#nmatrix-projects)  
+  - [Making daru-view independent](#daru-view)
+  - [Rubyplot projects](#rubyplot)
+  - [Speed up Daru](#daru)
+  - [Binding Ruby against D](#ruby-d-binding)
+
+- [Submitting Your Own Idea](#submit-own-idea)
 
 
 # Contact
@@ -49,6 +50,11 @@ Guidelines for mentors to submit projects:
 - Write a small 'Skills' section detailing the skills that the student must possess to complete the project.
 - Write down your own GitHub handle and contact details in a 'Mentor Details' section over which the student can contact you.
 - If anyone else wants to co-mentor a project, please specify your details along with the mentor's details.
+
+
+<a name="projects">
+
+# Project Ideas
 
 <a name="nmatrix-projects"/>
 
@@ -208,3 +214,37 @@ Interest in multi-languages, high performance computing, C, D etc.
 Difficulty: Advanced (indeed)
 
 Mentor: @pjotrp, @george-githinji, members of @biod
+
+<a name="submit-own-idea">
+
+# Submitting Your Own Idea
+
+If you have something completely different idea in your mind. First, you should start a discussion thread on the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/sciruby-dev) for your idea. The SciRuby will surely look into it and the idea may get improved during the discussion to be selected for GSoC period. 
+
+The best project for you is one you are interested in and are knowledgeable about. That way,
+you will be the most successful and productive in your project and have the most fun doing it,
+while we will be the most confident in your commitment and your ability to
+complete it.
+
+**Please use the below Idea Template to Mention Ideas:**
+
+### Title
+
+**Idea**
+
+(project idea, how it will help Ruby community and future of the project)
+
+**Current status of the idea**
+
+(Describe the work that has been done and timeline)
+
+**Involved Software and technology**
+
+**Difficulty**
+
+(Advanced, Intermediate, or Beginner and any specific comments on the
+difficulty)
+
+**Skills and Knowledge required**
+
+(Any prerequisite knowledge or approach needed)
