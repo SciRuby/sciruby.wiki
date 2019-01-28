@@ -178,7 +178,12 @@ You can find most of the examples in [here](https://github.com/sciruby/daru#note
 
 While it has many methods for data wrangling, it is slow for a lot of use cases (check out [these benchmarks](https://github.com/SciRuby/daru/tree/master/benchmarks)). This task will involve figuring out the slow areas of daru and porting them to [Rubex](https://github.com/v0dro/rubex), which is a language for writing C extensions for Ruby or using _simple_ Ruby C extension.
 
-Student need to benchmark various daru methods and prove that porting them to Rubex will significantly impact performance.
+Student needs to benchmark various daru methods and prove that porting them to Rubex will significantly impact performance.
+
+**Why this project is important:**
+
+- SciRuby is planning for a powerful and fast Machine learning gem, that will be completely compatible with daru and [namtrix](https://github.com/SciRuby/nmatrix) gem. So we have to make daru faster and more powerful accordingly. We need to find a solution using [namtrix](https://github.com/SciRuby/nmatrix) as well. 
+
 
 **Related links**
 
