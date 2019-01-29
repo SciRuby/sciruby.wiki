@@ -184,6 +184,10 @@ Student needs to benchmark various daru methods and prove that porting them to R
 
 - SciRuby is planning for a powerful and fast Machine learning gem, that will be completely compatible with daru and [namtrix](https://github.com/SciRuby/nmatrix) gem. So we have to make daru faster and more powerful accordingly. We need to find a solution using [namtrix](https://github.com/SciRuby/nmatrix) as well. 
 
+**Other tasks**
+
+- Better error handler. Refer [#479](https://github.com/SciRuby/daru/issues/479)
+- Follow-up of GSoC'17: remove obsolete parts from main gem [#405](https://github.com/SciRuby/daru/issues/405)
 
 **Related links**
 
