@@ -52,6 +52,9 @@ Guidelines for mentors to submit projects:
 - If anyone else wants to co-mentor a project, please specify your details along with the mentor's details.
 
 
+***
+
+
 <a name="projects">
 
 # Project Ideas
@@ -70,6 +73,9 @@ NMatrix currently relies on ATLAS/CBLAS/CLAPACK and standard LAPACK for several 
 - Implement indexers for NMatrix.
 - Mentors: Prasun Anand(@prasunanand) , , Co-mentor - Shekhar (@Shekharrajak)
 - Recommended skills: Some C/C++ would be beneficial, as you'll need to be working under the hood on NMatrix.
+
+
+***
 
 <a name="daru-view"/>
 
@@ -114,6 +120,8 @@ You can find more details about in this wiki page - ['Making daru-view independe
  - Difficulty: Moderate.
 
 
+***
+
 <a name="rubyplot">
 
 ## Rubyplot projects
@@ -145,10 +153,6 @@ In the current state, `Line` and `Scatter` plots exist as two different kinds of
 
 This project will greatly enhance the plotting interface of Rubyplot and pave the way for much greater expansion.
 
-* Difficulty: Moderate
-* Skills: Ruby, familiarity with visualization.
-* Mentors: @v0dro (Sameer)
-
 #### Add support for subplots and various other kinds of plots
 
 Currently the support for various types of plots is very limited. This project will involve two things:
@@ -161,6 +165,8 @@ The above list is not exhaustive. The student should feel free to propose their 
 * Difficulty: Moderate
 * Skills: Ruby, geometry, familiarity with visualization.
 * Mentors: @v0dro (Sameer Deshmukh), Co-mentor - (Shekhar @Shekharrajak)
+
+***
 
 <a name="daru">
 
@@ -209,6 +215,8 @@ Difficulty: Advanced
 
 Mentor: @v0dro, Shekhar (@Shekharrajak), Co-mentor: Athitya Kumar (@athityakumar)
 
+***
+
 <a name="ruby-d-binding" >
 
 ## Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
@@ -223,6 +231,10 @@ Interest in multi-languages, high performance computing, C, D etc.
 Difficulty: Advanced (indeed)
 
 Mentor: @pjotrp, @george-githinji, members of @biod
+
+
+***
+
 
 <a name="submit-own-idea">
 
