@@ -37,6 +37,8 @@ As such, we never treat money as the carrot, nor the withholding of money as the
 
 Proof of our student retention methods paying off can be seen in the fact that many of our current mentors, including the org admin, are past students. These results show that SciRuby is able to use GSoC as an effective catalyst for transforming students into full participants.
 
+
+
 ### Has your org been accepted as a mentor org in Google Summer of Code before?
 
 Yes
@@ -87,7 +89,7 @@ visualization, artificial intelligence, parallel algorithms, data science, gpu c
 https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2019-Ideas
 
 ### Short Description (180 char)
-SciRuby's purpose is providing science, numerical, and visualization infrastructure for the Ruby Programming Language. We develop and maintain several libraries for this purpose.
+SciRuby's purpose is providing science, numerical, machine learning, and visualization infrastructure for the Ruby Programming Language.
 
 ### Long Description (2000 char)
 The SciRuby project is oriented towards providing computational research infrastructure for the Ruby Programming Language. SciRuby consists of a fairly large number of gems, including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, plotrb, Nyaplot, MDArray, Publisci, Ruby-Band, daru, rubex, arrayfire-rb, rbcuda, and NMatrix.
