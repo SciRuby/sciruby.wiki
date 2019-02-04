@@ -49,6 +49,15 @@ Yes
 
 [https://github.com/SciRuby](https://github.com/SciRuby)
 
+### For each year your organization has participated, provide the counts of successful and total students.
+
+* 2013: (5/5) Monica Dragan (with PhyloSoC), Alberto Arrigoni, Ankur Goel, Will Strinz, Wan Zuhao
+* 2014: (4/4) Nishida Naoki, Rajat Kapoor, Magdalen Berns, Lahiru Lasundun
+* 2015: (5/5) Alexej Gossman, Will Levine, Ivan Evgrafov, Abinash Meher, Sameer Deshmukh
+* 2016: (4/4) Prasun Anand, Gaurav Tamba, Lokesh Sharma, Rajith Vidanaarachchi
+* 2017: (3/3) Prasun Anand, Atithya Kumar, Shekhar Prasad Rajak
+* 2018: (4/5) Arafat Khan, Prakriti Gupta, Pranav Garg, Nilay Pochhi
+
 ### Anything else we should know (optional)? (500 chars)
 
 We support diversity. We filter applicants by asking a specific "bonus" question (https://goo.gl/UkLzHv). If applicants make a joke, we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. Students who might create a hostile environment for others are rejected.
