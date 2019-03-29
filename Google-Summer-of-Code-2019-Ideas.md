@@ -240,13 +240,18 @@ Mentor: @pjotrp, @george-githinji, members of @biod
 
 ### Ruby Wrappers for SymEngine
 
-A project started by the [SymPy](www.sympy.org/en/index.html) organisation, [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ [symbolic manipulation](https://en.wikipedia.org/wiki/Symbolic_computation) library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the [Computer Algebra System](https://en.wikipedia.org/wiki/Computer_algebra_system) once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at [symengine.rb](https://github.com/symengine/symengine.rb). Few things that the project involves are:
-    - Extending the C interface of SymEngine library.
-    - Wrapping up the C interface for Ruby using Ruby C API, including error handling.
-    - Designing the Ruby interface.
-    - Integrating IRuby with symengine gem for better printing and writing IRuby notebooks.
-    - Integrating the gem with existing gems like `gmp`, `mpfr` and `mpc`.
-    - Making the installation of symengine gem easier.
+A project started by the [SymPy](www.sympy.org/en/index.html) organisation, [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ [symbolic manipulation](https://en.wikipedia.org/wiki/Symbolic_computation) library. 
+
+It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the [Computer Algebra System](https://en.wikipedia.org/wiki/Computer_algebra_system) once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. 
+
+The project for Ruby bindings has already been setup at [symengine.rb](https://github.com/symengine/symengine.rb). Few things that the project involves are:
+
+* Extending the C interface of SymEngine library.
+* Wrapping up the C interface for Ruby using Ruby C API, including error handling.
+* Designing the Ruby interface.
+* Integrating IRuby with symengine gem for better printing and writing IRuby notebooks.
+* Integrating the gem with existing gems like `gmp`, `mpfr` and `mpc`.
+* Making the installation of symengine gem easier.
 
 You can find the same idea in SymPy Idea-list [here](https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#improve-ruby-wrappers.)
 
