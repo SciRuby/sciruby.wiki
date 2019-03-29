@@ -8,7 +8,7 @@ Ideas for Google Summer of Code 2019.
   - [Rubyplot projects](#rubyplot)
   - [Speed up Daru](#daru)
   - [Binding Ruby against D](#ruby-d-binding)
-  - [Ruby wrapper for SymEngine](#symengine.rb)
+  - [Improve Ruby wrapper for SymEngine](#symengine.rb)
 
 - [Submitting Your Own Idea](#submit-own-idea)
 
@@ -238,7 +238,7 @@ Mentor: @pjotrp, @george-githinji, members of @biod
 
 <a name="symengine.rb">
 
-### Ruby Wrappers for SymEngine
+### Improve Ruby wrapper for SymEngine
 
 A project started by the [SymPy](www.sympy.org/en/index.html) organisation, [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ [symbolic manipulation](https://en.wikipedia.org/wiki/Symbolic_computation) library. 
 
