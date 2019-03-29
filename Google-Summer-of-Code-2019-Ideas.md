@@ -240,7 +240,7 @@ Mentor: @pjotrp, @george-githinji, members of @biod
 
 ### Ruby Wrappers for SymEngine
 
-* A project started by the [SymPy](www.sympy.org/en/index.html) organisation, [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ [symbolic manipulation](https://en.wikipedia.org/wiki/Symbolic_computation) library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the [Computer Algebra System](https://en.wikipedia.org/wiki/Computer_algebra_system) once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at [symengine.rb](https://github.com/symengine/symengine.rb). Few things that the project involves are:
+A project started by the [SymPy](www.sympy.org/en/index.html) organisation, [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ [symbolic manipulation](https://en.wikipedia.org/wiki/Symbolic_computation) library. It solves mathematical problems the same way a human does, but way more quickly and precisely. The motivation for SymEngine is to develop the [Computer Algebra System](https://en.wikipedia.org/wiki/Computer_algebra_system) once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. The project for Ruby bindings has already been setup at [symengine.rb](https://github.com/symengine/symengine.rb). Few things that the project involves are:
     - Extending the C interface of SymEngine library.
     - Wrapping up the C interface for Ruby using Ruby C API, including error handling.
     - Designing the Ruby interface.
@@ -250,14 +250,13 @@ Mentor: @pjotrp, @george-githinji, members of @biod
 
 You can find the same idea in SymPy Idea-list [here](https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#improve-ruby-wrappers.)
 
-Important links:
-
+**Important links:**
     - [GSoC 2016 report](https://rajithsays.wordpress.com/2016/08/19/gsoc-epilogue/)
     - [GSoC 2015 work](http://sciruby.com/blog/2015/08/17/ruby-wrappers-for-symengine/)
 
-* Recommended skills: You should be comfortable with C/C++ and familiar with Ruby. Refer to the [wiki](https://github.com/symengine/symengine.rb/wiki) to get started.
+**Recommended skills:** You should be comfortable with C/C++ and familiar with Ruby. Refer to the [wiki](https://github.com/symengine/symengine.rb/wiki) to get started.
 
-* Mentors: Co-mentor @Shekharrajak
+**Mentors:** Co-mentor @Shekharrajak
 
 ***
 
