@@ -119,7 +119,7 @@ You can find more details about in this wiki page - ['Making daru-view independe
 
 <a name="daru">
 
-## Speed up Daru
+## Speed up Daru and improvements & enhancement in daru API
 
 [daru](https://github.com/SciRuby/daru) (Data Analysis in RUby) is a library for storage, analysis, manipulation and visualization of data in Ruby. Th has various features like : 
 
