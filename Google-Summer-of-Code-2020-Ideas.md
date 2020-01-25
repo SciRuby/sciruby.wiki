@@ -133,11 +133,17 @@ You can find most of the examples in [here](https://github.com/sciruby/daru#note
 
 While it has many methods for data wrangling, it is slow for a lot of use cases (check out [these benchmarks](https://github.com/SciRuby/daru/tree/master/benchmarks)). This task will involve figuring out the slow areas of daru and porting them to [Rubex](https://github.com/v0dro/rubex), which is a language for writing C extensions for Ruby or using _simple_ Ruby C extension.
 
-Student needs to benchmark various daru methods and prove that porting them to Rubex will significantly impact performance.
+ - Student needs to benchmark various daru methods and check how the Ruby C binding can help significant performance boost.
+ - List out features that are essential for data science and not present in daru currently.
+ - How can we remove visualization and I/O APIs from `daru` and use the `daru-view` and `daru-io` plugin gems instead?
 
 **Why this project is important:**
 
 - SciRuby is planning for a powerful and fast Machine learning gem, that will be completely compatible with daru and [namtrix](https://github.com/SciRuby/nmatrix) gem. So we have to make daru faster and more powerful accordingly. We need to find a solution using [namtrix](https://github.com/SciRuby/nmatrix) as well. 
+
+- If we want to improve Ruby for Data Science usage we have to keep update the daru features and it's API as per the present situation.
+
+- We already have plugin gems for visualization and I/O operation which is stable and functional. So we may now think about removing it from `daru` and use the `daru-io` and `daru-view` instead. 
 
 **Other tasks**
 
