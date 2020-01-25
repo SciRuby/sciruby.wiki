@@ -5,7 +5,7 @@ Ideas for Google Summer of Code 2020.
 - [Project Ideas](#projects)
   - [NMatrix projects](#nmatrix-projects)  
   - [Making daru-view independent](#daru-view)
-  - [Speed up Daru](#daru)
+  - [Improvements & Enhancement in Daru](#daru)
   - [Binding Ruby against D](#ruby-d-binding)
   - [Improve Ruby wrapper for SymEngine](#symengine.rb)
 
