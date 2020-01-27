@@ -61,17 +61,19 @@ Guidelines for mentors to submit projects:
 
 <a name="nmatrix-projects"/>
 
-## NMatrix projects
+## NumRuby projects
 
-TODO
+NumRuby is a successor of NMatrix. NumRuby is a linear algebra library for Ruby that is highly performance oriented.
 
-#### Improving NMatrix
+#### Improving NumRuby
 
-TODO
-
-
+* Add serialization support.
+* Slicing to make use of view instead of copying data.
+* Fix broadcasting.
+* Implement random engine.
+* Release NumRuby gem.
+* Mentors: Prasun Anand(@prasunanand)
 ***
-
 <a name="daru-view"/>
 
 ## Making daru-view independent
