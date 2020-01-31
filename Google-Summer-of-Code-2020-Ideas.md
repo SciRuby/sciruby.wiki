@@ -3,7 +3,7 @@ Ideas for Google Summer of Code 2020.
 ## Table of Contents  
 
 - [Project Ideas](#projects)
-  - [NMatrix projects](#nmatrix-projects)  
+  - [NMatrix/NumRuby projects](#nmatrix-projects)  
   - [Making daru-view independent](#daru-view)
   - [Improvements & Enhancement in Daru](#daru)
   - [Binding Ruby against D](#ruby-d-binding)
@@ -121,7 +121,7 @@ You can find more details about in this wiki page - ['Making daru-view independe
 
 <a name="daru">
 
-## Speed up Daru and improvements & enhancement in daru API
+## Improvements & enhancement in daru API
 
 [daru](https://github.com/SciRuby/daru) (Data Analysis in RUby) is a library for storage, analysis, manipulation and visualization of data in Ruby. Th has various features like : 
 
@@ -172,7 +172,7 @@ Experience in data analysis | Experience in Ruby and C | General understanding o
 
 Difficulty: Advanced
 
-Mentor: @v0dro, Shekhar (@Shekharrajak), Co-mentor: Athitya Kumar (@athityakumar)
+Mentor: @v0dro, Shekhar (@Shekharrajak)
 
 ***
 
