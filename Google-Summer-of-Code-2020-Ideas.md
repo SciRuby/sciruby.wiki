@@ -8,6 +8,7 @@ Ideas for Google Summer of Code 2020.
   - [Improvements & Enhancement in Daru](#daru)
   - [Binding Ruby against D](#ruby-d-binding)
   - [Improve Ruby wrapper for SymEngine](#symengine.rb)
+  - [Ruby wrapper for Shogun - Machine learning library](#shogun)
 
 - [Submitting Your Own Idea](#submit-own-idea)
 
@@ -223,9 +224,9 @@ You can find the same idea in SymPy Idea-list [here](https://github.com/sympy/sy
 
 ***
 
-<a name="Machine Learning gem - Shogun">
+<a name="shogun">
 
-# Ruby wrapper for Shogun
+# Ruby wrapper for Shogun - Machine learning library
 
 [Shogun](https://github.com/shogun-toolbox/shogun) is an open-source machine learning library that offers a wide range of efficient and unified machine learning methods. It is written in C++ and provides Ruby wrapper as well.
 
