@@ -223,6 +223,21 @@ You can find the same idea in SymPy Idea-list [here](https://github.com/sympy/sy
 
 ***
 
+<a name="Machine Learning gem - Shogun">
+
+# Ruby wrapper for Shogun
+
+[Shogun](https://github.com/shogun-toolbox/shogun) is an open-source machine learning library that offers a wide range of efficient and unified machine learning methods. It is written in C++ and provides Ruby wrapper as well.
+
+We have plan to make it compatible with SciRuby data science related gems like: daru, daru-io & daru-view, nmatrix, rubyplot, distribution, statsample and all other which is useful in some point for data science projects.
+
+Ongoing discussion is happening here: [#4814](https://github.com/shogun-toolbox/shogun/issues/4814).
+
+SciRuby and Shogun team will be collaborating to make it happen.
+
+Potential mentor: Co-mentor: @shekharrajak
+
+***
 
 <a name="submit-own-idea">
 
