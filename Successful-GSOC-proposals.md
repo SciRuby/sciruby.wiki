@@ -17,3 +17,8 @@ Potential students who want to apply to SciRuby for GSOC 2019 can go through the
 
 # GSOC 2018
 * @pgtgrly - [RubyPlot - Creating a scientific plotting library for Ruby](https://github.com/pgtgrly/Cairo_Graph/wiki/Google-Summer-of-Code-2018-Application)
+
+# GSOC 2019
+
+* [Alish Dipani](https://github.com/alishdipani) - [Adding Magick back-end support and iruby integration to Rubyplot.](https://github.com/alishdipani/rubyplot/wiki/GSoC-2019-Proposal)
+* [Udit Gulati](https://github.com/Uditgulati) - [Improving NMatrix: Adding features to NMatrix core](https://docs.google.com/document/d/1MR01QZeX_8h7a16nmkOYlyrVt--osB1Yg9Vo0xXYtSw/edit)
