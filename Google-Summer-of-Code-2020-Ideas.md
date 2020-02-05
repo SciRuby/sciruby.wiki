@@ -7,6 +7,7 @@ Ideas for Google Summer of Code 2020.
   - [Making daru-view independent](#daru-view)
   - [Improvements & Enhancement in Daru](#daru)
   - [Binding Ruby against D](#ruby-d-binding)
+  - [Ruby for scientific publications](#ruby-scipub)
   - [Improve Ruby wrapper for SymEngine](#symengine.rb)
   - [Ruby wrapper for Shogun - Machine learning library](#shogun)
 
@@ -191,6 +192,21 @@ Interest in multi-languages, high performance computing, C, D etc.
 Difficulty: Advanced (indeed)
 
 Mentor: @pjotrp, @george-githinji, members of @biod
+
+***
+
+<a name="ruby-scipub" >
+
+## Ruby for Scientific Publications
+
+The backend for the [Journal of Open Source Software (JOSS)](https://joss.theoj.org/) is written in Ruby and makes full use of the Github API. The full work flow is based on the github issue tracker. In this project we want to refactor the source code and make it flexible to it can target multiple backends and be built on a full free software stack. For the existing code base see https://github.com/openjournals/ Whedon and whedon-api repositories. 
+
+Skills:
+Interest in Ruby, web programming, Github API and scientific publishing
+
+Difficulty: Moderate
+
+Mentor: @pjotrp, @arfon, members of @openjournals
 
 
 ***
