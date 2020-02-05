@@ -199,14 +199,14 @@ Mentor: @pjotrp, @george-githinji, members of @biod
 
 ## Ruby for Scientific Publications
 
-The backend for the [Journal of Open Source Software (JOSS)](https://joss.theoj.org/) is written in Ruby and makes full use of the Github API. The full work flow is based on the github issue tracker. In this project we want to refactor the source code and make it flexible to it can target multiple backends and be built on a full free software stack. For the existing code base see https://github.com/openjournals/ Whedon and whedon-api repositories. 
+The backend for the [Journal of Open Source Software (JOSS)](https://joss.theoj.org/) is written in Ruby and makes full use of the Github API. The full work flow is based on the github issue tracker. In this project we want to refactor the source code and make it flexible to it can target multiple backends and be built on a full free software stack. Ruby is ideal for web-programming and this work is embedded in development happening for JOSS. With this publication oriented software we also target other journals, such as the [BiohackrXiv](https://biohackrxiv.org/). For the existing code base see https://github.com/openjournals/ Whedon and whedon-api repositories. 
 
 Skills:
 Interest in Ruby, web programming, Github API and scientific publishing
 
 Difficulty: Moderate
 
-Mentor: @pjotrp, @arfon, members of @openjournals
+Mentor: @pjotrp, @ktym, @arfon, members of @openjournals
 
 
 ***
