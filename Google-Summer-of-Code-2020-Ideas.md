@@ -1,3 +1,5 @@
+Note: We didn't apply for GSoC 2020. These ideas will be used next year.
+
 Ideas for Google Summer of Code 2020.
 
 ## Table of Contents  
