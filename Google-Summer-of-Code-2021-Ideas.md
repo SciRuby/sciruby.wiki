@@ -1,6 +1,6 @@
 This page contains ideas for Google Summer of Code 2021.
 
-Ruby 3.0 was released in December 2020 and is an exciting! Ruby is a great language for learning and boosting your productivity. Joining the SciRuby Google Summer of Code will make you a better programmer. 
+Ruby 3.0 was released in December 2020 and is exciting! Ruby's death has been greatly exaggerated. Ruby is a great language for learning and boosting your productivity. Writing code in Ruby is fun. Joining the SciRuby Google Summer of Code will make you a better programmer. 
  
 ## Table of Contents  
 
