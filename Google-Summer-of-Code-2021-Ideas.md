@@ -1,14 +1,15 @@
-Note: We didn't apply for GSoC 2021. These ideas will be used next year.
+This page contains ideas for Google Summer of Code 2021.
 
-Ideas for Google Summer of Code 2021.
-
+Ruby 3.0 was released in December 2020 and is an exciting! Ruby is a great language for learning and boosting your productivity. Joining the SciRuby Google Summer of Code will make you a better programmer. 
+ 
 ## Table of Contents  
 
 - [Project Ideas](#projects)
   - [NMatrix/NumRuby projects](#nmatrix-projects)  
   - [Making daru-view independent](#daru-view)
   - [Improvements & Enhancement in Daru](#daru)
-  - [Binding Ruby against D](#ruby-d-binding)
+  - [Ruby with Rust](#ruby-rust)
+  - [Ruby and the common workflow language (CWL)](#ruby-cwl)
   - [Ruby for scientific publications](#ruby-scipub)
   - [Improve Ruby wrapper for SymEngine](#symengine.rb)
   - [Ruby wrapper for Shogun - Machine learning library](#shogun)
@@ -24,7 +25,7 @@ IMPORTANT NOTICE: SciRuby encourages diversity. Scientific progress in general b
 
 # Instructions for students
 
-We strongly recommend that you pick one of the ideas listed below. We value contributions in advance of GSoC, even if they're just little ones. Go pick out something in one of our trackers and work on it, talk to folks on the listserv, and get an idea for what features are needed.
+We strongly recommend that you pick one of the ideas listed below. We value contributions in advance of GSoC, even if they're just little ones. Go pick out something in one of our trackers and work on it, talk to folks on the listserv, and get an idea for what features are needed. These projects are not carved in stone, we can still adapt them to your ideas. Note the new GSoC is much shorter than in previous years. Projects should match the time line.
 
 You don't need to know a lot about Ruby to work on a project: depending on how much you already know, it'll be pretty easy to learn enough to be able to contribute. However, you may need some familiarity with scientific computation. If you don't have any, take a look at ["Numerical Recipes in C"](http://www.amazon.com/Numerical-Recipes-Scientific-Computing-Edition/dp/0521431085/ref=sr_1_2?ie=UTF8&qid=1364107894&sr=8-2&keywords=numerical+recipes+in+C), which you'll probably find in your university's library.
 
@@ -180,20 +181,38 @@ Mentor: @v0dro, Shekhar (@Shekharrajak)
 
 ***
 
-<a name="ruby-d-binding" >
+<a name="ruby-cwl" >
 
-## Binding SciRuby against HPC D libraries for artificial intelligence, linear algebra etc.
+## Using Ruby as a DSL for the common workflow language (CWL)
 
-Usually C-extensions are written for speed. D is a language with C-like syntax that compiles to similar runtime speeds. D is safer than C and provides high-level OOP and FP support to boot. Here we propose to bind Ruby against D extensions. For this we will take some existing D projects, such as [MIR](http://docs.mir.dlang.io/latest/index.html), a high performance math library, and make good use of them in Ruby. For Python automatic wrappers exist and we may need to replicate those for Ruby.
+CWL is a specification for building pipelines of tools. The configuration is in YAML. We would like to create a Ruby
+DSL that can generate these YAML definitions so we have an elegant way for deploying workflows on compute clusters. CWL is use, for example,
+in [COVID-19 PubSeq](http://covid19.genenetwork.org/)
 
-The student will bind a number of pre-agreed functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. Software deployment of mixed languages often proves difficult. For software deployment we will use Bioconda and/or GNU Guix to make sure others can use the setup.
+The student will create a number of pre-agreed functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. 
+
+Skills: Interest in DSLs, workflows, parallel computing.
+
+Difficulty: Average
+
+Mentor: @pjotrp, @george-githinji, @mr-c
+
+***
+
+<a name="ruby-rust" >
+
+## Binding SciRuby against HPC Rust libraries for artificial intelligence, linear algebra etc.
+
+Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming.
+
+The student will bind a number of pre-agreed functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. Software deployment of mixed languages often proves difficult. 
 
 Skills:
-Interest in multi-languages, high performance computing, C, D etc.
+Interest in multi-languages, high performance computing, C, Rust etc.
 
 Difficulty: Advanced (indeed)
 
-Mentor: @pjotrp, @george-githinji, members of @biod
+Mentor: @pjotrp, @george-githinji, @chfi
 
 ***
 
