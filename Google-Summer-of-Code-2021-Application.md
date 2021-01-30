@@ -46,13 +46,17 @@ https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2021-Student-Appli
 ### Proposal Tags
 
 ### Contact Methods
+
 Chat: 
+
 Mailing List: https://groups.google.com/g/sciruby-dev
+
 General Email: 
 
 ### Links
 
 Twitter: https://twitter.com/sciruby
+
 Blog: http://sciruby.com/blog/
 
 
