@@ -33,7 +33,7 @@ In any case, if you feel your skills aren't enough for some project, please ask 
 
 See also:
 - [Previously successful GSOC proposals](https://github.com/SciRuby/sciruby/wiki/Successful-GSOC-proposals).
-- [Application Guidelines for GSOC 2019](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2019-Student-Application).
+- [Application Guidelines for GSOC 2021](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2021-Student-Application).
 
 # Read this before you commit your first patches
 
