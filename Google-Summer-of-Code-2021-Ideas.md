@@ -8,7 +8,8 @@ Ruby 3.0 was released in December 2020 and is an exciting major upgrade of a gre
   - [NMatrix/NumRuby projects](#nmatrix-projects)  
   - [Making daru-view independent](#daru-view)
   - [Improvements & Enhancement in Daru](#daru)
-  - [Ruby with Rust](#ruby-rust)
+  - [Ruby with machine learning Rust](#ruby-rust)
+  - [Ruby with pangenomes in Rust](#ruby-pangenomes)
   - [Ruby and the common workflow language (CWL)](#ruby-cwl)
   - [Ruby for scientific publications](#ruby-scipub)
   - [Improve Ruby wrapper for SymEngine](#symengine.rb)
@@ -213,6 +214,23 @@ Interest in multi-languages, high performance computing, C, Rust etc.
 Difficulty: Advanced (indeed)
 
 Mentor: @pjotrp, @george-githinji, @chfi
+
+***
+
+<a name="ruby-pangenomes" >
+
+## Pangenomes solutions for Ruby in Rust
+
+Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming.
+
+The student will work on [pangenome](https://pangenome.github.io/) functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. 
+
+Skills:
+Interest in multi-languages, high performance computing, C, Rust etc.
+
+Difficulty: Advanced (indeed)
+
+Mentor: @pjotrp, @george-githinji, @chfi, @ekg
 
 ***
 
