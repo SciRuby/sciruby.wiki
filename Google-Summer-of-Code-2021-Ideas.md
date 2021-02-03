@@ -96,9 +96,9 @@ We have solved problems like (mainly):
 - daru dataframe or vector compatible plotting gem.
 - a gem that can work smoothly in any Ruby web application framework, IRuby notebook as well as terminal.
 
-So now it is the time to be independent
+So now it is the time to be independent,
 
-**Because -**
+**Because:**
  
 - we don't have much control over these gems and also we will be keep adding new features directly from HighCharts and Google Charts official sites.
 
@@ -119,7 +119,7 @@ You can find more details about in this wiki page - ['Making daru-view independe
 #### About project
 
  - Skills: Basic knowledge of Ruby, [Design pattern](https://bogdanvlviv.com/posts/ruby/patterns/design-patterns-in-ruby.html) and Design Principles, Javascript and Ruby web application frameworks.
- - Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro), Athitya Kumar (@athityakumar)
+ - Mentors: Shekhar (@Shekharrajak), Sameer (@v0dro)
  - Difficulty: Moderate.
 
 
