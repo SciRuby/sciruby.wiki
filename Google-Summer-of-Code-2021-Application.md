@@ -125,6 +125,9 @@ Yes. Years participated: 2013, 2014, 2015, 2016, 2017, 2018, 2019.
 * 2018: (4/5) Arafat Khan, Prakriti Gupta, Pranav Garg, Nilay Pochhi
 * 2019: (2/2) Alish Dhipani, Udit Gulati
 
+### Is your organization part of any government?
+No
+
 ### Anything else we should know (optional)? (500 chars)
 
 We support diversity. We filter applicants by asking a specific "bonus" question (http://bit.ly/3clDVc4). If applicants make a joke, we use it as an opportunity for dialogue — and most later provide much more thoughtful answers. Students who might create a hostile environment for others are rejected.
