@@ -123,7 +123,7 @@ Yes. Years participated: 2013, 2014, 2015, 2016, 2017, 2018, 2019.
 * 2016: (4/4) Prasun Anand, Gaurav Tamba, Lokesh Sharma, Rajith Vidanaarachchi
 * 2017: (3/3) Prasun Anand, Atithya Kumar, Shekhar Prasad Rajak
 * 2018: (4/5) Arafat Khan, Prakriti Gupta, Pranav Garg, Nilay Pochhi
-* 2019: (2/2) Alish Dhipani, Udit Gulati
+* 2019: (2/2) Alish Dipani, Udit Gulati
 
 ### Is your organization part of any government?
 No
