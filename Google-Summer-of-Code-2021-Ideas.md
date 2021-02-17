@@ -2,9 +2,9 @@ This page contains ideas for Google Summer of Code (GSoC) 2021.
 
 Ruby 3.0 was released in December 2020 and is an exciting major upgrade of a great programming language! Ruby is used in industry and science. Ruby is a great language for learning and boosting your productivity. Writing code in Ruby is fun. Joining the SciRuby Google Summer of Code will make you a better programmer.
 
-Our projects aim to make Ruby a better environment for science. Even if it is true that python has become the most prominent language for science we think that Ruby is the superior language and makes students better programmers.  
+Our projects aim to make Ruby a better environment for science. Even if it is true that python has become the most prominent language for science we think that Ruby is the superior language and makes students (and mentors!) better programmers.  We encourage diversity and the SciRuby project consists of friendly people from many backgrounds and nationalities. We have a code of conduct which can be found on the main website.
 
-With the new GSoC projects are limited to about 180 hours of work. We have take care to adjust tasks, but often it is hard to predict how long something will take. During GSoC we'll adjust the programme accordingly.
+With the new GSoC projects are limited to about 180 hours of work. We have take care to adjust tasks, but often it is hard to predict how long something will take. During GSoC we'll adjust the program accordingly. Mentors are reachable through the mailing list of the GNU Guix project. Also, feel free to contact us individually.
  
 ## Table of Contents  
 
