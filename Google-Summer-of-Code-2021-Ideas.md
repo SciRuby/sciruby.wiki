@@ -9,15 +9,15 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
 ## Table of Contents  
 
 - [Project Ideas](#projects)
-  - [NMatrix/NumRuby projects](#nmatrix-projects)  
-  - [Making daru-view independent](#daru-view)
-  - [Improvements & Enhancement in Daru](#daru)
-  - [Ruby with machine learning Rust](#ruby-rust)
-  - [Pangenomes for Ruby](#ruby-pangenomes)
-  - [Ruby and the common workflow language (CWL)](#ruby-cwl)
-  - [Ruby for scientific publications](#ruby-scipub)
-  - [Improve Ruby wrapper for SymEngine](#symengine.rb)
-  - [Ruby wrapper for Shogun - Machine learning library](#shogun)
+  1. [NMatrix/NumRuby projects](#nmatrix-projects)  
+  1. [Making daru-view independent](#daru-view)
+  1. [Improvements & Enhancement in Daru](#daru)
+  1. [Ruby with machine learning Rust](#ruby-rust)
+  1. [Pangenomes for Ruby](#ruby-pangenomes)
+  1. [Ruby and the common workflow language (CWL)](#ruby-cwl)
+  1. [Ruby for scientific publications](#ruby-scipub)
+  1. [Improve Ruby wrapper for SymEngine](#symengine.rb)
+  1. [Ruby wrapper for Shogun - Machine learning library](#shogun)
 
 - [Submitting Your Own Idea](#submit-own-idea)
 
