@@ -13,7 +13,7 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
   - [Making daru-view independent](#daru-view)
   - [Improvements & Enhancement in Daru](#daru)
   - [Ruby with machine learning Rust](#ruby-rust)
-  - [Ruby with pangenomes in Rust](#ruby-pangenomes)
+  - [Pangenomes for Ruby](#ruby-pangenomes)
   - [Ruby and the common workflow language (CWL)](#ruby-cwl)
   - [Ruby for scientific publications](#ruby-scipub)
   - [Improve Ruby wrapper for SymEngine](#symengine.rb)
