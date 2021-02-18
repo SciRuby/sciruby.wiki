@@ -75,7 +75,9 @@ Guidelines for mentors to submit projects:
 
 NumRuby is a successor of NMatrix. NumRuby is a linear algebra library for Ruby that is highly performance oriented.
 
-#### Improving NumRuby
+## Improving NumRuby
+
+NumRuby is a successor of NMatrix. NumRuby is a linear algebra library for Ruby that is highly performance oriented.
 
 * Add serialization support.
 * Slicing to make use of view instead of copying data.
@@ -83,6 +85,35 @@ NumRuby is a successor of NMatrix. NumRuby is a linear algebra library for Ruby 
 * Implement random engine.
 * Release NumRuby gem.
 * Mentors: Prasun Anand(@prasunanand), Udit Gulati(@uditgulati)
+
+## Make NumRuby back-end agnostic
+
+Currently, NumRuby uses OpenBLAS for matrix, vector products. A user should also be able to use other BLAS implementations such as Intel MKL.
+
+* Decouple NumRuby code from OpenBLAS.
+* Implement generic code for BLAS library interface.
+* Make sure that the library is working as expected using different BLAS implementations. Write tests for same.
+* Write benchmarking code for the same.
+* Mentors: Prasun Anand(@prasunanand), Udit Gulati(@uditgulati)
+
+## Adding graph algorithms support for Ruby-Sparse
+
+NumRuby is for dense matrices computation. For sparse matrices computation, we have Ruby-Sparse. Ruby-Sparse is a relatively newer project with a lot of potential. Sparse matrices are well suited for Graph algorithms. We currently don't have any graph algorithms support and it is quite useful to have this in the library itself.
+
+* Read and understand the most used graph algorithms. Come up with the most optimal implementations for these algorithms.
+* Implement the most basic graph algorithms for CSR/CSC and DIA sparse types.
+* Implement some of the frequently used advance graph algorithms for CSR only.
+* Mentors: Prasun Anand(@prasunanand), Udit Gulati(@uditgulati)
+
+## Implement Block sparse type support
+
+Block Compressed Row (BSR) sparse matrix format is a type of sparse matrix implementation which has recently been used quite frequently in the scientific work and hence been recently implemented in most of the major sparse libraries.
+
+* Provide BSR sparse matrix support.
+* Implement efficient conversion with dense matrix libraries like NumRuby and Numo-NArray.
+* Implement efficient conversion with other sparse implementations (CSR, CSC, DIA).
+* Mentors: Prasun Anand(@prasunanand), Udit Gulati(@uditgulati)
+
 ***
 <a name="daru-view"/>
 
