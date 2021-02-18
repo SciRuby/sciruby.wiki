@@ -20,7 +20,7 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
   1. [Improve Ruby wrapper for SymEngine](#symengine.rb)
   1. [Ruby wrapper for Shogun - Machine learning library](#shogun)
 
-Or [submitting your own idea](#submit-own-idea)
+Or [submit your own idea](#submit-own-idea)
 
 
 # Contact
