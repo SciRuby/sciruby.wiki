@@ -8,7 +8,8 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
  
 ## Table of Contents  
 
-- [Project Ideas](#projects)
+### Project Ideas
+
   1. [NMatrix/NumRuby projects](#nmatrix-projects)  
   1. [Making daru-view independent](#daru-view)
   1. [Improvements & Enhancement in Daru](#daru)
@@ -19,7 +20,7 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
   1. [Improve Ruby wrapper for SymEngine](#symengine.rb)
   1. [Ruby wrapper for Shogun - Machine learning library](#shogun)
 
-- [Submitting Your Own Idea](#submit-own-idea)
+Or [submitting your own idea](#submit-own-idea)
 
 
 # Contact
