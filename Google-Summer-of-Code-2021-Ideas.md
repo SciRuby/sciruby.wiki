@@ -82,7 +82,7 @@ NumRuby is a successor of NMatrix. NumRuby is a linear algebra library for Ruby 
 * Fix broadcasting.
 * Implement random engine.
 * Release NumRuby gem.
-* Mentors: Prasun Anand(@prasunanand)
+* Mentors: Prasun Anand(@prasunanand), Udit Gulati(@uditgulati)
 ***
 <a name="daru-view"/>
 
