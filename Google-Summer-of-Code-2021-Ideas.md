@@ -23,10 +23,9 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
 
 
 # Contact
+You can join us in the `#sciruby` channel on `chat.freenode.net` or via our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/sciruby-dev).
 
-Feel free to reach us by joining `#sciruby` on `chat.freenode.net` or via our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/sciruby-dev).
-
-IMPORTANT NOTICE: SciRuby encourages diversity. Scientific progress in general benefits from diversity and software development for science is no exception. We are really happy that the number of people from Asia, Africa and South America applying for GSoC projects is increasing. Our org admin this year is from India, our previous org admin was from Brazil. We have had students from Japan, India, Sri Lanka, Russia, etc. We have women software developers in our programme. We are happy to hear from you all!
+IMPORTANT NOTICE: SciRuby encourages diversity. Scientific progress in general benefits from diversity and software development for science is no exception. We are really happy that the number of people from Asia, Africa and South America applying for GSoC projects is increasing. Our org admin this year is from India, our previous org admin was from Brazil. We have had students from Japan, India, Sri Lanka, Russia, etc. We have women software developers in our program. We are happy to hear from you all!
 
 # Instructions for students
 
@@ -239,7 +238,7 @@ Mentor: @pjotrp, @george-githinji, @mr-c
 
 ## Binding SciRuby against HPC Rust libraries for artificial intelligence, linear algebra etc.
 
-Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming.
+Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming. In SciRuby we love all languages that start with the letter R.
 
 The student will bind a number of pre-agreed functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. Software deployment of mixed languages often proves difficult. 
 
@@ -310,7 +309,7 @@ You can find the same idea in SymPy Idea-list [here](https://github.com/sympy/sy
 
 **Recommended skills:** You should be comfortable with C/C++ and familiar with Ruby. Refer to the [wiki](https://github.com/symengine/symengine.rb/wiki) to get started.
 
-**Mentors:** Co-mentor @Shekharrajak
+**Mentors:** Co-mentor @Shekharrajak and @pjotrp
 
 ***
 
@@ -326,7 +325,7 @@ Ongoing discussion is happening here: [#4814](https://github.com/shogun-toolbox/
 
 SciRuby and Shogun team will be collaborating to make it happen.
 
-Potential mentor: Co-mentor: @shekharrajak
+Potential mentor: @prasunanand Co-mentor: @shekharrajak
 
 ***
 
