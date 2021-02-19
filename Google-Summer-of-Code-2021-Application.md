@@ -34,11 +34,12 @@ The SciRuby project is oriented towards providing computational research infrast
 
 NMatrix has been awarded grants by the Ruby Association in 2012 and 2015, and has a goal of supplying Ruby with a robust, versatile linear algebra library with support for both dense and sparse matrices. Statsample and its related packages aim to provide Ruby with statistical analysis packages, while daru, nyaplot and gnuplotrb take care of data analysis and visualization. Nyaplot was awarded the Ruby Association Grant in 2014, Rubex and tensorflow.rb received it in 2016 and RbCUDA in 2017.
 
-NMatrix has been recently reimplemented with backend purely in C with the aim to have efficient and more readable and maintainable code. Ruby-Sparse and RubyPlot are 2 recently started projects with good community support and high utility for scientific community.
+NMatrix has been recently reimplemented with backend purely in C with the aim to have efficient and more readable and maintainable code. Ruby-Sparse and RubyPlot are projects with good community support and high utility for scientific community.
 
 Working on SciRuby is a chance to get involved at the ground floor on a project which is viewed as critical by many Rubyists, including Ruby's creator, Matz. In fact, all the grants issued by the Ruby Association (which is headed by Matz) in 2016 (and most in 2017) have gone to scientific projects.
 
-Since we are first and foremost a science-related project, we expect successful student projects to lead to publications. Better yet, students might get to see their code go into orbit, or used to save lives in biomedical research.
+SciRuby is a growth organization. SciRuby students become mentors and SciRuby mentors become org-admins.
+Students might get to see their code go into orbit, or used to save lives in biomedical research.
 
 ### Application Instructions
 https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2021-Student-Application
