@@ -30,7 +30,7 @@ https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2021-Ideas
 SciRuby's purpose is providing science, numerical, machine learning, and visualization infrastructure for the Ruby Programming Language.
 
 ### Long Description (2000 char)
-The SciRuby project is oriented towards providing computational research infrastructure for the Ruby Programming Language. SciRuby consists of a fairly large number of gems, including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, plotrb, Nyaplot, MDArray, Publisci, Ruby-Band, daru, rubex, arrayfire-rb, rbcuda, and NMatrix.
+The SciRuby project is oriented towards providing computational research infrastructure for the exciting Ruby Programming Language. SciRuby consists of a fairly large number of gems, including statsample, statsample-glm, statsample-timeseries, distribution, minimization, integration, rubyvis, plotrb, Nyaplot, MDArray, Publisci, Ruby-Band, daru, rubex, arrayfire-rb, rbcuda, and NMatrix.
 
 NMatrix has been awarded grants by the Ruby Association in 2012 and 2015, and has a goal of supplying Ruby with a robust, versatile linear algebra library with support for both dense and sparse matrices. Statsample and its related packages aim to provide Ruby with statistical analysis packages, while daru, nyaplot and gnuplotrb take care of data analysis and visualization. Nyaplot was awarded the Ruby Association Grant in 2014, Rubex and tensorflow.rb received it in 2016 and RbCUDA in 2017.
 
@@ -38,8 +38,7 @@ NMatrix has been recently reimplemented with backend purely in C with the aim to
 
 Working on SciRuby is a chance to get involved at the ground floor on a project which is viewed as critical by many Rubyists, including Ruby's creator, Matz. In fact, all the grants issued by the Ruby Association (which is headed by Matz) in 2016 (and most in 2017) have gone to scientific projects.
 
-SciRuby is a growth organization. SciRuby students become mentors and SciRuby mentors become org-admins.
-Students might get to see their code go into orbit, or used to save lives in biomedical research.
+SciRuby is a growth organization. SciRuby students become mentors and SciRuby mentors become org-admins. Students might get to see their code go into orbit and the code might get used to save lives in biomedical research.
 
 ### Application Instructions
 https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2021-Student-Application
