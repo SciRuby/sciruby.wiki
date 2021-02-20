@@ -1,3 +1,5 @@
+<img src="http://sciruby.com/images/logo.png" align="right" width="300">
+
 This page contains ideas for Google Summer of Code (GSoC) 2021.
 
 Ruby 3.0 was released in December 2020 and is an exciting major upgrade of a great programming language! Ruby is used in industry and science. Ruby is a great language for learning and boosting your productivity. Writing code in Ruby is fun. Joining the SciRuby Google Summer of Code will make you a better programmer.
@@ -221,6 +223,8 @@ Mentor: @v0dro, Shekhar (@Shekharrajak)
 
 ## Using Ruby as a DSL for the common workflow language (CWL)
 
+<img src="https://view.commonwl.org/img/CWL-Logo-nofonts.svg" width="200" align="right">
+
 CWL is a specification for building pipelines of tools. The configuration is in YAML. We would like to create a Ruby
 DSL that can generate these YAML definitions so we have an elegant way for deploying workflows on compute clusters. CWL is use, for example,
 in [COVID-19 PubSeq](http://covid19.genenetwork.org/)
@@ -239,9 +243,14 @@ Mentor: @pjotrp, @george-githinji, @mr-c
 
 ## Binding SciRuby against HPC Rust libraries for artificial intelligence, linear algebra etc.
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Rust_programming_language_black_logo.svg/240px-Rust_programming_language_black_logo.svg.png" align="right">
+
+
 Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming. In SciRuby we love all languages that start with the letter R.
 
 The student will bind a number of pre-agreed functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. Software deployment of mixed languages often proves difficult. 
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ruby_logo.svg/240px-Ruby_logo.svg.png" width="120" align="left">
 
 Skills:
 Interest in multi-languages, high performance computing, C, Rust etc.
@@ -255,6 +264,8 @@ Mentor: @pjotrp, @george-githinji, @chfi
 <a name="ruby-pangenomes" >
 
 ## Pangenomes solutions for Ruby in Rust
+
+<img src="https://github.com/vgteam/sequenceTubeMap/raw/master/images/header.png">
 
 Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming.
 
