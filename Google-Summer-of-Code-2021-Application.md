@@ -3,6 +3,8 @@
 ### Org Name
 Ruby Science Foundation
 
+<img src="http://sciruby.com/images/logo.png" align="right" width="300">
+
 ### Website URL
 http://sciruby.com/
 
