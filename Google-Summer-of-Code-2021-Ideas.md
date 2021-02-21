@@ -13,14 +13,15 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
 ### Project Ideas
 
   1. [NMatrix/NumRuby projects](#nmatrix-projects)  
-  1. [Making daru-view independent](#daru-view)
-  1. [Improvements & Enhancement in Daru](#daru)
-  1. [Ruby with machine learning Rust](#ruby-rust)
-  1. [Pangenomes for Ruby](#ruby-pangenomes)
-  1. [Ruby and the common workflow language (CWL)](#ruby-cwl)
-  1. [Ruby for scientific publications](#ruby-scipub)
-  1. [Improve Ruby wrapper for SymEngine](#symengine.rb)
-  1. [Ruby wrapper for Shogun - Machine learning library](#shogun)
+  2. [Making daru-view independent](#daru-view)
+  3. [Improvements & Enhancement in Daru](#daru)
+  4. [Ruby with machine learning Rust](#ruby-rust)
+  5. [Technical Analysis with Ruby](#talib-rb)
+  6. [Pangenomes for Ruby](#ruby-pangenomes)
+  7. [Ruby and the common workflow language (CWL)](#ruby-cwl)
+  8. [Ruby for scientific publications](#ruby-scipub)
+  9. [Improve Ruby wrapper for SymEngine](#symengine.rb)
+  10. [Ruby wrapper for Shogun - Machine learning library](#shogun)
 
 Or [submit your own idea](#submit-own-idea)
 
@@ -216,6 +217,16 @@ Experience in data analysis | Experience in Ruby and C | General understanding o
 Difficulty: Advanced
 
 Mentor: @v0dro, Shekhar (@Shekharrajak)
+
+***
+## Technical Analysis library for exchange based securities and commodities market.
+
+Interested students should take a look at
+https://github.com/rivella50/talib-ruby .
+We are going to build on top of it.
+
+Skills required:
+Maths, Statistics, Finance, C and Ruby
 
 ***
 
