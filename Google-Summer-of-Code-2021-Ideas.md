@@ -228,6 +228,11 @@ We are going to build on top of it.
 Skills required:
 Maths, Statistics, Finance, C and Ruby
 
+Difficulty: Medium
+
+Mentor: @prasunanand, @uditgulati)
+
+
 ***
 
 <a name="ruby-cwl" >
