@@ -12,12 +12,12 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
 
 ### Project Ideas
 
+  1. [Pangenomes for Ruby](#ruby-pangenomes)
   1. [NMatrix/NumRuby projects](#nmatrix-projects)  
   2. [Making daru-view independent](#daru-view)
   3. [Improvements & Enhancement in Daru](#daru)
   4. [Ruby with machine learning Rust](#ruby-rust)
   5. [Technical Analysis with Ruby](#talib-rb)
-  6. [Pangenomes for Ruby](#ruby-pangenomes)
   7. [Ruby and the common workflow language (CWL)](#ruby-cwl)
   8. [Ruby for scientific publications](#ruby-scipub)
   9. [Improve Ruby wrapper for SymEngine](#symengine.rb)
@@ -64,6 +64,25 @@ Guidelines for mentors to submit projects:
 - Write down your own GitHub handle and contact details in a 'Mentor Details' section over which the student can contact you.
 - If anyone else wants to co-mentor a project, please specify your details along with the mentor's details.
 
+
+***
+
+<a name="ruby-pangenomes" >
+
+## Pangenomes solutions for Ruby in Rust
+
+<img src="https://github.com/vgteam/sequenceTubeMap/raw/master/images/header.png">
+
+Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming.
+
+The student will work on [pangenome](https://pangenome.github.io/) functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. 
+
+Skills:
+Interest in multi-languages, high performance computing, C, Rust etc.
+
+Difficulty: Advanced (indeed)
+
+Mentor: @pjotrp, @george-githinji, @chfi, @ekg
 
 ***
 
@@ -274,25 +293,6 @@ Interest in multi-languages, high performance computing, C, Rust etc.
 Difficulty: Advanced (indeed)
 
 Mentor: @pjotrp, @george-githinji, @chfi
-
-***
-
-<a name="ruby-pangenomes" >
-
-## Pangenomes solutions for Ruby in Rust
-
-<img src="https://github.com/vgteam/sequenceTubeMap/raw/master/images/header.png">
-
-Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming.
-
-The student will work on [pangenome](https://pangenome.github.io/) functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. 
-
-Skills:
-Interest in multi-languages, high performance computing, C, Rust etc.
-
-Difficulty: Advanced (indeed)
-
-Mentor: @pjotrp, @george-githinji, @chfi, @ekg
 
 ***
 
