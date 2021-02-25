@@ -19,6 +19,8 @@ With the new GSoC projects are limited to about 180 hours of work. We have take 
   4. [Ruby with machine learning Rust](#ruby-rust)
   5. [Technical Analysis with Ruby](#talib-rb)
   7. [Ruby and the common workflow language (CWL)](#ruby-cwl)
+  7. [Binding SciRuby against HPC Rust libraries for artificial intelligence, linear algebra etc.](#ruby-rust)
+  7. [Apply gaming technology with the pangenome explorer using graphics on GPU](#ruby-gpu)
   8. [Ruby for scientific publications](#ruby-scipub)
   9. [Improve Ruby wrapper for SymEngine](#symengine.rb)
   10. [Ruby wrapper for Shogun - Machine learning library](#shogun)
@@ -293,6 +295,28 @@ Interest in multi-languages, high performance computing, C, Rust etc.
 Difficulty: Advanced (indeed)
 
 Mentor: @pjotrp, @george-githinji, @chfi
+
+***
+
+~1min video showing a yeast pangenome: https://youtu.be/TOJZeeCqatk
+
+<a name="ruby-gpu" >
+
+## Apply gaming technology with the pangenome explorer using graphics on GPU
+
+gfaestus is a Vulkan-accelerated GFA visualization tool for pangenomes. Help add Ruby bindings and Rust functionality for the pangenome explorer. Check out this [online video](https://youtu.be/TOJZeeCqatk)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ruby_logo.svg/240px-Ruby_logo.svg.png" width="120" align="left">
+
+Code is at https://github.com/chfi/gfaestus
+
+Skills:
+Interest in multi-languages, GPU graphics, FPS, C, Rust etc.
+
+Difficulty: Advanced (indeed)
+
+Mentor: @chfi, @ekg, @pjotrp and others on matrix/element pangenome groups
+
 
 ***
 
