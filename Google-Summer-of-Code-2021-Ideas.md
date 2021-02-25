@@ -75,7 +75,7 @@ Guidelines for mentors to submit projects:
 
 Usually C-extensions are written for speed. Rust is a safe alternative that can reach comparable speeds and has high level abstractions for multi-core programming.
 
-The student will work on [pangenome](https://pangenome.github.io/) functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. 
+The student will work on [pangenome](https://pangenome.github.io/) functionalities, optimize them, document them and provide a path for similar exercises that can be done by others. If you want to know more about pangenomes and why they are at the cutting edge of research in (human) genetics: watch the [talk](http://ipfs.genenetwork.org/ipfs/QmaPSbK3H3dcGD8KYeNoNjRu3bZQUw86Et2b86huQfzmoH) by Erik Garrison.
 
 Skills:
 Interest in multi-languages, high performance computing, C, Rust etc.
