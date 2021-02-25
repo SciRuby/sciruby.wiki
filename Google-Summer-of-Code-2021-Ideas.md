@@ -306,7 +306,7 @@ Mentor: @pjotrp, @george-githinji, @chfi
 
 gfaestus is a Vulkan-accelerated GFA visualization tool for pangenomes. Help add Ruby bindings and Rust functionality for the pangenome explorer. Check out this [online video](https://youtu.be/TOJZeeCqatk)
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ruby_logo.svg/240px-Ruby_logo.svg.png" width="120" align="left">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Vulkan_RGB_Dec16.svg/320px-Vulkan_RGB_Dec16.svg.png" width="120" align="left"> Vulkan is a low-overhead, cross-platform 3D graphics and computing API. Vulkan targets high-performance realtime 3D graphics applications such as video games and interactive media across all platforms. Compared to OpenGL, Direct3D 11 and Metal, Vulkan is intended to offer higher performance and more balanced CPU/GPU usage.
 
 Code is at https://github.com/chfi/gfaestus
 
